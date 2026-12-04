@@ -391,5 +391,73 @@ d'autres défauts :
 - c61010a : `in out` scalaire de type privé ;
 - c52008b : tableau de records dynamiques comme composant dynamique d'un record (`_AR_REC1._FST_1` introuvable).
 
-**Lot suivant (32)** : composant **mutable** (forme B, taille maximale, `__MUTABLE = 1` dans le composant) et
-forme D (c43204e).
+Les lots 32 à 34 ont traité la forme B, puis le reste de la famille, sauf la forme D (c43204e) : sections suivantes.
+
+### Lot 32 — composant record dynamique mutable (forme B) ; composants FLOAT
+
+- *Taille* : la place réservée est la taille **maximale** (`CODE_TAILLE_MAX`, bornes ramenées). Rien n'est évalué ni
+  contrôlé avant l'allocation.
+- *Pose en place* : discriminants **par défaut**, évalués une fois par objet et contrôlés, puis descripteurs
+  contrôlés : CONSTRAINT_ERROR à la création de l'objet, pas au type (c37215d). `__MUTABLE = 1` dans l'objet
+  composant.
+- *Affectation* `R.C := X` et agrégats : destination mutable, discriminants libres (`CODE_COPIE_RECORD_DYNAMIQUE`
+  lit `__MUTABLE`).
+- `R.C'CONSTRAINED` : lu dans l'objet composant (`CODE_CONSTRAINED`, préfixe `DN_COMPONENT_ID`). Approximation
+  connue : le composant d'une constante devrait rendre TRUE.
+- **Défaut préexistant corrigé** : un composant `FLOAT` d'un record recevait 4 octets alors que `FLOAT` est porté en
+  double ; le champ suivant écrasait la moitié haute (c37009a). `STATIC_TYPE_SIZE_BITS` rend 64 pour `DN_FLOAT`,
+  comme `COMP_SIZE_BITS` pour les tableaux. `FLOAT'SIZE` reste 32.
+- Fait : T1m 769 → 774, T2 772 → 777 (c32114a, c34006l, c34007u, c37009a, c45272a), 0 perdu ; témoin `recdyn4`.
+
+### Lot 33 — sous-types de records (frontal), discriminants hérités, `'CONSTRAINED` étendu
+
+- **Frontal** (`idl-sem_phase-nod_walk.adb`, `DN_SUBTYPE_DECL`). La modification V.MORIN du 18/6/2025 posait
+  `XD_SOURCE_NAME := SOURCE_NAME` sur le TYPE_SPEC de toute déclaration de sous-type. Pour `SUBTYPE S IS R` (sans
+  contrainte), ce TYPE_SPEC est le nœud **même** de `R`, partagé : `R` était renommé `S`. D'où NOT VISIBLE BY
+  SELECTION sur ses composants (c37206a, c37404a/b) et un mauvais nom de patron dans l'expanseur (c37213d). On ne
+  renomme plus qu'un nœud nouveau, et pour un RECORD seulement. Pour un tableau ou un scalaire, l'expanseur nomme
+  le patron du sous-type d'après ce nom, notamment dans une instance : cc3224a cassait avec une restriction
+  générale. **Le fichier est en CRLF** : toute retouche doit les conserver (sinon le patch fait 3 000 lignes).
+- `types_decls`, INSERE_LES_DISCRIMINANTS et TRAITER_LES_DISCRIMINANTS : `SM_DISCRIMINANT_S` du TYPE_SPEC au lieu de
+  `AS_DSCRMT_DECL_S` de la déclaration, donc les discriminants hérités de `TYPE D IS NEW R` sont compris.
+- `CODE_CONSTRAINED` : préfixe `P.ALL` → TRUE (LRM 4.8) ; préfixe `A (I)` → `__MUTABLE xor 1` d'un élément dynamique,
+  FALSE pour un élément statique à discriminants par défaut, TRUE sinon. CODE_ATTRIBUTE aiguille `A (I)'CONSTRAINED`
+  avant la garde « préfixe indexé (D10) ».
+- Fait : T1m 774 → 780, T2 777 → 783 (c37215b, c37215d, c37404a, c37404b, c74203a, cc3236a), 0 perdu ;
+  témoin `sub2`.
+
+### Lot 34 — élaboration au type, variantes absentes, égalité à variantes, affectation contrôlée
+
+1. *Bornes sans discriminant* (LRM 3.7, 3.6.1). Dans `C : T (F (5) .. D)`, la borne `F (5)` est évaluée une fois, à
+   l'élaboration du record, et rangée dans `<record>.__BF_C` / `__BL_C`. Prédicat `BORNE_ELABOREE`, émission
+   `ELABORER_BORNES` (CODE_RECORD_DECL, seulement si `SM_DERIVED = TREE_VOID`), lecture `BORNE_DISCR_OU_TYPE`
+   (CODE_INIT_DESCRIPTEURS). Un dérivé lit les cellules de son parent (`RACINE_DISPOSITION` suit `SM_DERIVED`).
+2. *Contraintes sans discriminant d'un composant record* : `C : R (D, F (3))`, l'expression est rangée dans
+   `__DC_C_<discr>` (`DISCR_ELABORE` : expression non littérale, sans discriminant, d'une contrainte
+   non élaborée au type, `MARQUE_ALIGNEMENT /= 1`). Lue par POSER_DISCRIMINANTS_COMPOSANT et INIT_RECORD_A (paramètres `COMP_ID`, `OWNER`).
+   Pas de contrôle de gamme au type : il reste fait à la création de l'objet.
+3. *Compatibilité à l'élaboration* (LRM 3.7.2) : `SUBTYPE S IS CC (1)` et `TYPE AC IS ACCESS CC (1)` d'un record
+   dynamique construisent un objet d'essai (`CODE_OBJET_DYNAMIQUE` puis `DROP`).
+4. *Variantes absentes* (LRM 3.7.3) : `CODE_TEST_VARIANTE` (choix statiques ; `others` = aucun choix des autres
+   variantes). CODE_INIT_DESCRIPTEURS émet une voie active contrôlée et une voie inactive aux bornes ramenées
+   (`BORNER_COURANT`) ; CODE_POSER_COMPOSANTS_RECORDS ne pose que la variante active. Les gabarits de tableaux de
+   records dynamiques reçoivent les valeurs implicites (`CODE_OBJET_DYNAMIQUE (…, INITIALISER => TRUE)`, trois
+   sites ; évaluées une fois par gabarit et non par composant, écart connu).
+5. *Égalité* (LRM 4.5.2) : la disposition additive laisse des zones mortes, donc pas de BLKCMP global en présence de
+   variantes. Tableau de records à variantes : élément par élément (`RECORD_A_VARIANTES`). Record sans variantes à
+   composant à variantes : voie champ par champ (`CHAMP_A_VARIANTES`). Champ record à variantes : récursion sur
+   cellules (COMPARER.CHAMP, EMIT_FIELD_CMP), au lieu de PROGRAM_ERROR.
+6. *Affectation d'un record statique à discriminants dont la destination est contrainte* (LRM 5.2 ; sous-type
+   contraint, objet désigné, type sans défauts) : `RECORD_CONTROLE`, `COPIE_RECORD_CONTROLEE` (INSTRUCTIONS) ;
+   discriminants comparés avant toute écriture, agrégat construit dans un temporaire de cadre, puis BLKMOV.
+7. `A_INIT_IMPLICITE` (LISTE_A_INIT) compte un composant record dynamique dont la base a des valeurs implicites.
+
+Fait : T1m 780 → 795 (c37010b, c37206a, c37213b/c/d/f/g/h, c37215c/f/g/h, c52008a, c52009a/b), T2 783 → 798 (mêmes gains) ;
+0 perdu ; TROU 114 → 114 ; point fixe (T2 : 8 617 968 octets, +105 Ko) ; témoin `elabd1`.
+
+**Restes de la famille** :
+- c52008b : tableau dynamique de records dynamiques en composant (`_AR_REC1._FST_1` introuvable) ;
+- c37213a/e, c37215a/e : égalité dont un opérande est un agrégat de record dynamique (TROU « opérande agrégat
+  taille non statique ») ;
+- c37208a, c45264a ; c43204e (forme D, dette D6) ; c48009b (allocateur qualifié statique) ; c61010a (`in out`
+  scalaire privé).

@@ -1,0 +1,100 @@
+DISK (I(nsert) nom > MOUNT DVI.INFO.NBOFALB  2876
+MOUNT amap size  2880
+MOUNT amap first  1
+MOUNT amap last  2876
+MOUNT amap bmap'size  2880
+VOLUME SANS TITRE MONTE
+PHASE 8 : RELECTURE APRES ARRET ET RELANCE
+OK     20 dossiers relus : enumeration en ordre croissant
+OK     20 dossiers relus : enumeration conforme
+OK     20 dossiers relus : recherche par nom conforme
+OK     fichier F3 relu
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+OK     tout nettoye : enumeration en ordre croissant
+OK     tout nettoye : enumeration conforme
+OK     tout nettoye : recherche par nom conforme
+OK     F3 detruit : NAME_ERROR
+BILAN 0 ECHEC(S)

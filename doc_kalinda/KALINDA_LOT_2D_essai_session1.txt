@@ -1,0 +1,2410 @@
+DISK (I(nsert) nom > MOUNT DVI.INFO.NBOFALB  2876
+MOUNT amap size  2880
+MOUNT amap first  1
+MOUNT amap last  2876
+MOUNT amap bmap'size  2880
+VOLUME SANS TITRE MONTE
+PHASE 1 : CREATION DE 150 DOSSIERS
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+OK     150 dossiers crees : enumeration en ordre croissant
+OK     150 dossiers crees : enumeration conforme
+OK     150 dossiers crees : recherche par nom conforme
+BLOCS LIBRES APRES LA PHASE 1 : 2744
+PHASE 2 : DESTRUCTION DE 130 DOSSIERS DANS LE DESORDRE
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+OK     apres 26 destructions : enumeration en ordre croissant
+OK     apres 26 destructions : enumeration conforme
+OK     apres 26 destructions : recherche par nom conforme
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+OK     apres 52 destructions : enumeration en ordre croissant
+OK     apres 52 destructions : enumeration conforme
+OK     apres 52 destructions : recherche par nom conforme
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+OK     apres 78 destructions : enumeration en ordre croissant
+OK     apres 78 destructions : enumeration conforme
+OK     apres 78 destructions : recherche par nom conforme
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+OK     apres 104 destructions : enumeration en ordre croissant
+OK     apres 104 destructions : enumeration conforme
+OK     apres 104 destructions : recherche par nom conforme
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+OK     apres 130 destructions : enumeration en ordre croissant
+OK     apres 130 destructions : enumeration conforme
+OK     apres 130 destructions : recherche par nom conforme
+PHASE 3 : RECREATION DES 130 DOSSIERS
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+OK     130 dossiers recrees : enumeration en ordre croissant
+OK     130 dossiers recrees : enumeration conforme
+OK     130 dossiers recrees : recherche par nom conforme
+BLOCS LIBRES APRES LA PHASE 3 : 2744
+OK     recreation sans allocation au catalogue (noeuds recycles)
+PHASE 4 : DESTRUCTION DE TOUS LES DOSSIERS
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+OK     tous detruits : enumeration en ordre croissant
+OK     tous detruits : enumeration conforme
+OK     tous detruits : recherche par nom conforme
+PHASE 5 : FICHIERS FRAGMENTES, EXTENSIONS AU-DELA DU TRIPLET
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+F1 COMMENCE AU BLOC 197
+OK     destruction d'un fichier ouvert : USE_ERROR
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+BLOCS LIBRES AVANT F1 ET F2, APRES LEUR DESTRUCTION : 2744 2744
+OK     les 96 blocs de F1 et F2 rendus au volume (12 extensions chacun)
+OK     destruction d'un fichier deja detruit : NAME_ERROR
+OK     destruction d'un fichier detruit ouvert : NAME_ERROR
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+F3 COMMENCE AU BLOC 197
+OK     blocs de F1 rendus au volume et repris par F3
+PHASE 6 : REFUS ET VALENCE
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+OK     valence de P apres creation de Q
+OK     destruction d'un dossier non vide : USE_ERROR
+OK     destruction de la racine : USE_ERROR
+OK     destruction d'un element absent : NAME_ERROR
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+OK     valence de P apres destruction de Q
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+PHASE 7 : ETAT LAISSE A LA SECONDE SESSION
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+SYNC_FLUSH nbofalb  2876
+SYNC_FLUSH blokmap size  2880
+SYNC_FLUSH blokmap first  1
+SYNC_FLUSH blokmap last  2876
+BILAN 0 ECHEC(S)
