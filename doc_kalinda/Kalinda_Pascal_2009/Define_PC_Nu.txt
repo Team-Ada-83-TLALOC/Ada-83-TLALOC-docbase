@@ -1,0 +1,5 @@
+{$SETC MACHINE_PC = True	}
+{$SETC OS_NEANT = True	}
+{$SETC MOUSE = True	}
+{$SETC DBG = True	}
+{$SETC BIGENDIAN = True	}

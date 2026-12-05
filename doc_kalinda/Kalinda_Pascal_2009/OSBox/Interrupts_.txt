@@ -1,0 +1,209 @@
+{---------------------------------------------------------------------------------------------------}
+{	UNIT	Interrupts_.p			}
+Unit Interrupts_;
+Interface Uses Types_;
+{---------------------------------------------------------------------------------------------------}
+
+  Procedure	_Init_IT;
+  Procedure	_Serial_1_IT;
+  Procedure	_Floppy_IT;
+  Procedure	_Timer_IT;
+  
+{---------------------------------------------------------------------------------------------------}
+
+
+
+
+
+{---------------------------------------------------------------------------------------------------}
+Implementation Uses
+{$IFC DEFINED MACHINE_PC}
+{$IFC DEFINED DBG} Debug_, {$ENDC}
+{$IFC DEFINED OS_NEANT} MSMouse_DRVR_, {$ENDC}
+{$ELSEC} Wacom_DRVR_,
+{$ENDC}
+	Types_, ASM_, Memory_, Memory_Corps,
+	Retrace_, Retrace_Corps, OS_Events_, OS_Utils_, OS_Utils_Corps,
+	Draw_, Debug_Utils_;
+
+{$IFC DEFINED MACHINE_PC}
+{$IFC DEFINED OS_NEANT}
+  Procedure	_ZeroDivide_EXC;		External;	{ Voir Debug_ASM_	}
+  Procedure	_Debug_EXC;		External;	{ Voir Debug_ASM_	}
+  Procedure	_NMI_EXC;		External;	{ Voir Debug_ASM_	}
+  Procedure	_Break_EXC;		External;	{ Voir Debug_ASM_	}
+  Procedure	_Overflow_EXC;		External;	{ Voir Debug_ASM_	}
+  Procedure	_Bounds_EXC;		External;	{ Voir Debug_ASM_	}
+  Procedure	_Invalid_Code_EXC;		External;	{ Voir Debug_ASM_	}
+  Procedure	_DeviceNotAvail_EXC;	External;	{ Voir Debug_ASM_	}
+
+  Procedure	_Double_Fault_EXC;		External;	{ Voir Debug_ASM_	}
+  Procedure	_Coprocessor_Overrun_EXC;	External;	{ Voir Debug_ASM_	}
+  Procedure	_Invalid_TSS_EXC;		External;	{ Voir Debug_ASM_	}
+  Procedure	_Segment_Absent_EXC;	External;	{ Voir Debug_ASM_	}
+  Procedure	_Stack_Fault_EXC;		External;	{ Voir Debug_ASM_	}
+  Procedure	_Protection_EXC;		External;	{ Voir Debug_ASM_	}
+  Procedure	_Page_Fault_EXC;		External;	{ Voir Debug_ASM_	}
+{ Pas d'IT 15	}
+  Procedure	_Float_Error_EXC;		External;	{ Voir Debug_ASM_	}
+  Procedure	_Alignment_Check_EXC;	External;	{ Voir Debug_ASM_	}
+  Procedure	_Machine_Check_EXC;		External;	{ Voir Debug_ASM_	}
+
+  Procedure	_Force_Debug;		External;	{ Voir Debug_ASM_	}
+
+  Procedure	_ASM_Launch_Floppy_IT;	External;	{ Voir ASM_	}
+  Procedure	_ASM_Launch_IRQ2_IT;	External;	{ Voir ASM_	}
+  Procedure	_ASM_Launch_PS2_IT;		External;	{ Voir ASM_	}
+{$ENDC}
+{$ENDC}
+{---------------------------------------------------------------------------------------------------}
+
+{|||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||}
+{ 1)	Procedure _Init_IT				}
+Procedure _Init_IT;
+Begin
+  VBLQueue^.qHead:= Nil;				{ Pour Zviter les probl_mes avec le Timer_IT	}
+{$IFC DEFINED MACHINE_PC}
+{$IFC DEFINED OS_NEANT}
+  ASM_SetIntVector
+
+(0, Adr(@_ZeroDivide_EXC));
+  ASM_SetIntVector
+
+(1, Adr(@_Debug_EXC));
+  ASM_SetIntVector
+
+(2, Adr(@_NMI_EXC));
+  ASM_SetIntVector
+
+(3, Adr(@_Break_EXC));
+  ASM_SetIntVector
+
+(4, Adr(@_Overflow_EXC));
+  ASM_SetIntVector
+
+(5, Adr(@_Bounds_EXC));
+  ASM_SetIntVector
+
+(6, Adr(@_Invalid_Code_EXC));
+  ASM_SetIntVector
+
+(7, Adr(@_DeviceNotAvail_EXC));
+
+  ASM_SetIntVector
+
+(8, Adr(@_Double_Fault_EXC));
+  ASM_SetIntVector
+
+(9, Adr(@_Coprocessor_Overrun_EXC));
+  ASM_SetIntVector
+
+(10, Adr(@_Invalid_TSS_EXC));
+  ASM_SetIntVector
+
+(11, Adr(@_Segment_Absent_EXC));
+  ASM_SetIntVector
+
+(12, Adr(@_Stack_Fault_EXC));
+  ASM_SetIntVector
+
+(13, Adr(@_Protection_EXC));
+  ASM_SetIntVector
+
+(14, Adr(@_Page_Fault_EXC));
+
+  ASM_SetIntVector
+
+(16, Adr(@_Float_Error_EXC));
+  ASM_SetIntVector
+
+(17, Adr(@_Alignment_Check_EXC));
+  ASM_SetIntVector
+
+(18, Adr(@_Machine_Check_EXC));
+  ASM_SetIntVector
+
+($20, Adr(@_ASM_Launch_Timer_IT));	{ L'IRQ IR_M0 appliquZe en h20	}
+  ASM_SetIntVector
+
+($21, Adr(@_ASM_Launch_Clav_IT));	{ L'IRQ IR_M1 (clavier) appliquZe en h21	}
+{$ENDC}
+{$ENDC}
+			{ L'IRQ IR_M3 (sZrie 1) appliquZe en h23	}
+{$IFC NOT DEFINED OS_WINDOWS}
+  ASM_SetIntVector
+
+($24, Adr(@_ASM_Launch_Serial_0_IT));	{ L'IRQ IR_M4 (sZrie 0) appliquZe en h24	}
+{$ENDC}
+			{ L'IRQ IR_M5 (disque dur) appliquZe en h25	}
+{$IFC DEFINED MACHINE_PC}
+{$IFC DEFINED OS_NEANT}
+  ASM_SetIntVector
+
+($26, Adr(@_ASM_Launch_Floppy_IT));	{ L'IRQ IR_M6 (contr(tm)leur de disquettes) appliquZe en h26	}
+{$ENDC}
+{$ENDC}
+
+{$IFC NOT DEFINED OS_WINDOWS}
+  ASM_SetIntVector
+
+($28, Adr(@_ASM_Launch_Timer_IT));	{ L'IRQ IR_E0 (RTC) appliquZe en h28 (sur la m_me procedure que Timer IT)	}
+{$ENDC}
+
+{$IFC DEFINED MACHINE_PC}
+{$IFC DEFINED OS_NEANT}
+  ASM_SetIntVector
+
+($2C, Adr(@_ASM_Launch_PS2_IT));	{ L'IRQ 1R_E4 appliquZe en h2C	}
+{$ENDC}
+{$ENDC}
+  
+  _ASM_Init_IT;	{ Ce qui est tr_s spZcifique (l'initalisation du PIC sur PC)	}
+  _ASM_EnableInterrupts;
+End;
+{|||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||}
+{ 3)	Procedure _Serial_1_IT				}
+Procedure _Serial_1_IT;
+Begin
+End;
+{|||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||}
+{ 4)	Procedure _Floppy_IT				}
+Procedure _Floppy_IT;
+Begin End;
+{|||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||}
+
+{---------------------------------------------------------------------------------------------------}
+Procedure StackSniffer;
+  Var SP: Adr;
+Begin
+  SP:= ASM_GetSP
+
+;
+  If (aS4(Adr(FinderTHz^.aBFZ)+Sizeof(EBloc))^ <> $54455354)		{ Motif 'TEST' effacZ par un passage de pile	}
+	Or (SP < ApplLimit_) Then Begin			{ ou pointeur de pile sous la limite de tas	}
+{    Dbg_MoveTo(10,470); Dbg_DisplayComment('Pile entrZe dans le tas ');
+    Dbg_DisplayAdr('SP ', SP); Dbg_DisplayAdr('ApplLimit_ ', ApplLimit_);	}
+  End;
+End;
+{|||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||}
+{ 5)	Procedure _Timer_IT				}
+Procedure _Timer_IT;
+  Label Fin;
+  Var aQ, aQFin: aQElem; Proc: VBLProcedure; Arrive: S2; ScanCode, AsciiCode: S1; Err: Erreur;
+Begin Inc(Ticks_);
+  StackSniffer;
+{	LANCER LES ROUTINES TEMPORISEES	}
+  aQ:= VBLQueue^.qHead;				{ Pointer la t_te de la file des routines temporisZes	}
+  If (aQ = Nil) Then Goto Fin;
+  aQFin:= VBLQueue^.qTail^.qLink;				{ Premier VBLTask non allouZ	}
+  While (aQ <> aQFin) Do With aVBLTask(aQ)^ Do Begin			{ Tant qu'il y a des VBLTasks allouZs	}
+    Dec(VblCount);					{ DZcompter le temps	}
+    If (VblCount = 0) Then Begin Proc:= VblProc;			{ Quand le dZcompte arrive ^ 0	}
+      Proc(aVBLTask(aQ));				{ Lancer la routine temporisZe	}
+    End;
+    If (VblCount = 0) Then Err:= _Circular_Dequeue_Free(aQ, VBLQueue);		{ Si le dZcompte n'a pas ZtZ remis ^ une valeur non nulle, libZrer le VBLTask	}
+    aQ:= aQ^.qLink;					{ Routine enfilZe suivante	}
+  End;
+Fin: End;
+{---------------------------------------------------------------------------------------------------}
+END.

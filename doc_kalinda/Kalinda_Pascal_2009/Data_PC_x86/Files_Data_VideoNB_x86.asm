@@ -1,0 +1,300 @@
+SECTION .text
+
+i	equ	0x00
+X	equ	0xFF
+
+global FloppyDskIcon
+FloppyDskIcon:
+db  i,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,i,i,i,i
+db  X,i,i,i,i,i,i,X,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,X,i,i,i,i,X,i,i,i
+db  X,i,i,i,i,i,i,X,i,i,i,i,i,i,i,i,i,X,X,X,i,i,i,X,i,i,i,i,i,X,i,i
+db  X,i,i,i,i,i,i,X,i,i,i,i,i,i,i,i,X,i,i,i,X,i,i,X,i,i,i,i,i,i,X,i
+db  X,i,i,i,i,i,i,X,i,i,i,i,i,i,i,i,X,i,i,i,X,i,i,X,i,i,i,i,i,i,i,X
+db  X,i,i,i,i,i,i,X,i,i,i,i,i,i,i,i,X,i,i,i,X,i,i,X,i,i,i,i,i,i,i,X
+db  X,i,i,i,i,i,i,X,i,i,i,i,i,i,i,i,X,i,i,i,X,i,i,X,i,i,i,i,i,i,i,X
+db  X,i,i,i,i,i,i,X,i,i,i,i,i,i,i,i,X,i,i,i,X,i,i,X,i,i,i,i,i,i,i,X
+db  X,i,i,i,i,i,i,X,i,i,i,i,i,i,i,i,i,X,X,X,i,i,i,X,i,i,i,i,i,i,i,X
+db  X,i,i,i,i,i,i,X,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,X,i,i,i,i,i,i,i,X
+db  X,i,i,i,i,i,i,i,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,i,i,i,i,i,i,i,i,X
+db  X,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,X
+db  X,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,X
+db  X,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,X
+db  X,i,i,i,i,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,i,i,i,i,X
+db  X,i,i,i,X,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,X,i,i,i,X
+db  X,i,i,i,X,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,X,i,i,i,X
+db  X,i,i,i,X,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,X,i,i,i,X
+db  X,i,i,i,X,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,X,i,i,i,X
+db  X,i,i,i,X,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,X,i,i,i,X
+db  X,i,i,i,X,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,X,i,i,i,X
+db  X,i,i,i,X,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,X,i,i,i,X
+db  X,i,i,i,X,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,X,i,i,i,X
+db  X,i,i,i,X,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,X,i,i,i,X
+db  X,i,i,i,X,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,X,i,i,i,X
+db  X,i,i,i,X,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,X,i,i,i,X
+db  X,i,i,i,X,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,X,i,i,i,X
+db  X,i,i,i,X,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,X,i,i,i,X
+db  X,i,i,i,X,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,X,i,i,i,X
+db  X,i,i,i,X,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,X,i,i,i,X
+db  X,i,i,i,X,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,X,i,i,i,X
+db  i,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,i
+
+global FloppyDskIconMask
+FloppyDskIconMask:
+db  i,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,i,i,i,i
+db  X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,i,i,i
+db  X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,i,i
+db  X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,i
+db  X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X
+db  X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X
+db  X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X
+db  X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X
+db  X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X
+db  X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X
+db  X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X
+db  X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X
+db  X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X
+db  X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X
+db  X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X
+db  X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X
+db  X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X
+db  X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X
+db  X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X
+db  X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X
+db  X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X
+db  X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X
+db  X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X
+db  X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X
+db  X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X
+db  X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X
+db  X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X
+db  X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X
+db  X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X
+db  X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X
+db  X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X
+db  i,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,i
+
+global FloppyDskIconContour
+FloppyDskIconContour:
+ dd 0
+
+global FolderIcon
+FolderIcon:
+db  i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i
+db  i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i
+db  i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i
+db  i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i
+db  i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i
+db  i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i
+db  i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i
+db  i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i
+db  i,i,i,i,i,X,X,X,X,X,X,X,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i
+db  i,i,i,i,X,i,i,i,i,i,i,i,X,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i
+db  i,i,i,X,i,i,i,i,i,i,i,i,i,X,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i
+db  i,i,X,i,i,i,i,i,i,i,i,i,i,i,X,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i
+db  i,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,i,i
+db  X,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,X,i
+db  X,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,X,i
+db  X,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,X,i
+db  X,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,X,i
+db  X,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,X,i
+db  X,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,X,i
+db  X,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,X,i
+db  X,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,X,i
+db  X,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,X,i
+db  X,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,X,i
+db  X,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,X,i
+db  X,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,X,i
+db  X,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,X,i
+db  X,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,X,i
+db  X,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,X,i
+db  X,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,X,i
+db  X,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,X,i
+db  X,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,X,i
+db  X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,i
+
+global FolderIconMask
+FolderIconMask:
+db  i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i
+db  i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i
+db  i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i
+db  i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i
+db  i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i
+db  i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i
+db  i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i
+db  i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i
+db  i,i,i,i,i,X,X,X,X,X,X,X,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i
+db  i,i,i,i,X,X,X,X,X,X,X,X,X,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i
+db  i,i,i,X,X,X,X,X,X,X,X,X,X,X,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i
+db  i,i,X,X,X,X,X,X,X,X,X,X,X,X,X,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i
+db  i,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,i,i
+db  X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,i
+db  X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,i
+db  X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,i
+db  X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,i
+db  X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,i
+db  X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,i
+db  X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,i
+db  X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,i
+db  X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,i
+db  X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,i
+db  X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,i
+db  X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,i
+db  X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,i
+db  X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,i
+db  X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,i
+db  X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,i
+db  X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,i
+db  X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,i
+db  X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,i
+
+global FolderIconContour
+FolderIconContour:
+ dd 0
+
+global ApplicationIcon
+ApplicationIcon:
+db  i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,X,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i
+db  i,i,i,i,i,i,i,i,i,i,i,i,i,i,X,i,X,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i
+db  i,i,i,i,i,i,i,i,i,i,i,i,i,X,i,i,i,X,i,i,i,i,i,i,i,i,i,i,i,i,i,i
+db  i,i,i,i,i,i,i,i,i,i,i,i,X,i,i,i,i,i,X,i,i,i,i,i,i,i,i,i,i,i,i,i
+db  i,i,i,i,i,i,i,i,i,i,i,X,i,i,i,i,i,i,i,X,i,i,i,i,i,i,i,i,i,i,i,i
+db  i,i,i,i,i,i,i,i,i,i,X,i,i,i,i,i,i,i,i,i,X,i,i,i,i,i,i,i,i,i,i,i
+db  i,i,i,i,i,i,i,i,i,X,i,i,i,i,i,i,i,i,i,i,i,X,i,i,i,i,i,i,i,i,i,i
+db  i,i,i,i,i,i,i,i,X,i,i,i,i,i,i,i,i,i,i,i,i,i,X,i,i,i,i,i,i,i,i,i
+db  i,i,i,i,i,i,i,X,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,X,i,i,i,i,i,i,i,i
+db  i,i,i,i,i,i,X,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,X,i,i,i,i,i,i,i
+db  i,i,i,i,i,X,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,X,i,i,i,i,i,i
+db  i,i,i,i,X,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,X,i,i,i,i,i
+db  i,i,i,X,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,X,i,i,i,i
+db  i,i,X,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,X,i,i,i
+db  i,X,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,X,X,X,X,X,X,i,i,i,i,i,X,i,i
+db  X,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,X,i,i,i,i,i,i,X,i,i,i,i,i,X,i
+db  i,X,i,i,i,i,i,i,i,i,i,i,i,i,i,i,X,i,i,i,i,i,i,i,i,X,i,i,i,i,i,X
+db  i,i,X,i,i,i,i,i,i,i,i,i,i,i,i,X,i,i,X,X,i,i,i,i,i,i,X,i,i,i,X,i
+db  i,i,i,X,i,i,i,i,i,i,i,i,i,i,i,X,X,X,i,i,X,i,i,i,i,i,i,X,i,X,i,i
+db  i,i,i,i,X,i,i,i,i,i,i,i,X,X,X,i,i,X,X,X,X,X,X,X,X,i,i,i,X,X,X,X
+db  i,i,i,i,i,X,i,i,i,i,i,i,i,i,X,i,i,i,i,i,i,i,i,i,i,i,i,X,i,X,X,X
+db  i,i,i,i,i,i,X,i,i,i,i,i,i,i,i,X,i,i,i,i,i,i,i,i,i,i,X,i,i,X,X,X
+db  i,i,i,i,i,i,i,X,i,i,i,i,i,i,i,i,X,i,i,i,i,i,i,i,i,X,i,i,i,X,X,X
+db  i,i,i,i,i,i,i,i,X,i,i,i,i,i,i,i,i,X,X,i,i,i,i,i,X,i,i,i,i,X,X,X
+db  i,i,i,i,i,i,i,i,i,X,i,i,i,i,i,i,i,i,i,X,X,X,X,X,X,X,X,i,i,X,X,X
+db  i,i,i,i,i,i,i,i,i,i,X,i,i,i,i,i,i,i,i,i,i,i,X,i,i,i,i,X,X,X,X,X
+db  i,i,i,i,i,i,i,i,i,i,i,X,i,i,i,i,i,i,i,i,i,X,i,i,i,i,i,i,i,X,X,X
+db  i,i,i,i,i,i,i,i,i,i,i,i,X,i,i,i,i,i,i,i,X,i,i,i,i,i,i,i,i,i,i,i
+db  i,i,i,i,i,i,i,i,i,i,i,i,i,X,i,i,i,i,i,X,i,i,i,i,i,i,i,i,i,i,i,i
+db  i,i,i,i,i,i,i,i,i,i,i,i,i,i,X,i,i,i,X,i,i,i,i,i,i,i,i,i,i,i,i,i
+db  i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,X,i,X,i,i,i,i,i,i,i,i,i,i,i,i,i,i
+db  i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,X,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i
+
+global ApplicationIconMask
+ApplicationIconMask:
+db  i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,X,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i
+db  i,i,i,i,i,i,i,i,i,i,i,i,i,i,X,X,X,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i
+db  i,i,i,i,i,i,i,i,i,i,i,i,i,X,X,X,X,X,i,i,i,i,i,i,i,i,i,i,i,i,i,i
+db  i,i,i,i,i,i,i,i,i,i,i,i,X,X,X,X,X,X,X,i,i,i,i,i,i,i,i,i,i,i,i,i
+db  i,i,i,i,i,i,i,i,i,i,i,X,X,X,X,X,X,X,X,X,i,i,i,i,i,i,i,i,i,i,i,i
+db  i,i,i,i,i,i,i,i,i,i,X,X,X,X,X,X,X,X,X,X,X,i,i,i,i,i,i,i,i,i,i,i
+db  i,i,i,i,i,i,i,i,i,X,X,X,X,X,X,X,X,X,X,X,X,X,i,i,i,i,i,i,i,i,i,i
+db  i,i,i,i,i,i,i,i,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,i,i,i,i,i,i,i,i,i
+db  i,i,i,i,i,i,i,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,i,i,i,i,i,i,i,i
+db  i,i,i,i,i,i,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,i,i,i,i,i,i,i
+db  i,i,i,i,i,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,i,i,i,i,i,i
+db  i,i,i,i,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,i,i,i,i,i
+db  i,i,i,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,i,i,i,i
+db  i,i,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,i,i,i
+db  i,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,i,i
+db  X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,i
+db  i,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X
+db  i,i,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,i
+db  i,i,i,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,i,i
+db  i,i,i,i,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X
+db  i,i,i,i,i,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X
+db  i,i,i,i,i,i,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X
+db  i,i,i,i,i,i,i,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X
+db  i,i,i,i,i,i,i,i,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X
+db  i,i,i,i,i,i,i,i,i,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X
+db  i,i,i,i,i,i,i,i,i,i,X,X,X,X,X,X,X,X,X,X,X,X,X,i,i,i,i,X,X,X,X,X
+db  i,i,i,i,i,i,i,i,i,i,i,X,X,X,X,X,X,X,X,X,X,X,i,i,i,i,i,i,i,X,X,X
+db  i,i,i,i,i,i,i,i,i,i,i,i,X,X,X,X,X,X,X,X,X,i,i,i,i,i,i,i,i,i,i,i
+db  i,i,i,i,i,i,i,i,i,i,i,i,i,X,X,X,X,X,X,X,i,i,i,i,i,i,i,i,i,i,i,i
+db  i,i,i,i,i,i,i,i,i,i,i,i,i,i,X,X,X,X,X,i,i,i,i,i,i,i,i,i,i,i,i,i
+db  i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,X,X,X,i,i,i,i,i,i,i,i,i,i,i,i,i,i
+db  i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,X,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i
+
+global ApplicationIconContour
+ApplicationIconContour:
+ dd 0
+
+global DocumentIcon
+DocumentIcon:
+db  i,i,i,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,i,i,i,i,i,i,i,i,i,i
+db  i,i,i,X,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,X,X,i,i,i,i,i,i,i,i,i
+db  i,i,i,X,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,X,i,X,i,i,i,i,i,i,i,i
+db  i,i,i,X,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,X,i,i,X,i,i,i,i,i,i,i
+db  i,i,i,X,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,X,i,i,i,X,i,i,i,i,i,i
+db  i,i,i,X,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,X,i,i,i,i,X,i,i,i,i,i
+db  i,i,i,X,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,X,X,X,X,X,X,X,i,i,i,i
+db  i,i,i,X,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,X,i,i,i,i
+db  i,i,i,X,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,X,i,i,i,i
+db  i,i,i,X,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,X,i,i,i,i
+db  i,i,i,X,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,X,i,i,i,i
+db  i,i,i,X,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,X,i,i,i,i
+db  i,i,i,X,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,X,i,i,i,i
+db  i,i,i,X,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,X,i,i,i,i
+db  i,i,i,X,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,X,i,i,i,i
+db  i,i,i,X,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,X,i,i,i,i
+db  i,i,i,X,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,X,i,i,i,i
+db  i,i,i,X,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,X,i,i,i,i
+db  i,i,i,X,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,X,i,i,i,i
+db  i,i,i,X,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,X,i,i,i,i
+db  i,i,i,X,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,X,i,i,i,i
+db  i,i,i,X,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,X,i,i,i,i
+db  i,i,i,X,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,X,i,i,i,i
+db  i,i,i,X,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,X,i,i,i,i
+db  i,i,i,X,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,X,i,i,i,i
+db  i,i,i,X,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,X,i,i,i,i
+db  i,i,i,X,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,X,i,i,i,i
+db  i,i,i,X,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,X,i,i,i,i
+db  i,i,i,X,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,X,i,i,i,i
+db  i,i,i,X,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,X,i,i,i,i
+db  i,i,i,X,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,X,i,i,i,i
+db  i,i,i,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,i,i,i,i
+
+global DocumentIconMask
+DocumentIconMask:
+db  i,i,i,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,i,i,i,i,i,i,i,i,i,i
+db  i,i,i,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,i,i,i,i,i,i,i,i,i
+db  i,i,i,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,i,i,i,i,i,i,i,i
+db  i,i,i,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,i,i,i,i,i,i,i
+db  i,i,i,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,i,i,i,i,i,i
+db  i,i,i,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,i,i,i,i,i
+db  i,i,i,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,i,i,i,i
+db  i,i,i,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,i,i,i,i
+db  i,i,i,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,i,i,i,i
+db  i,i,i,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,i,i,i,i
+db  i,i,i,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,i,i,i,i
+db  i,i,i,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,i,i,i,i
+db  i,i,i,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,i,i,i,i
+db  i,i,i,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,i,i,i,i
+db  i,i,i,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,i,i,i,i
+db  i,i,i,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,i,i,i,i
+db  i,i,i,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,i,i,i,i
+db  i,i,i,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,i,i,i,i
+db  i,i,i,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,i,i,i,i
+db  i,i,i,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,i,i,i,i
+db  i,i,i,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,i,i,i,i
+db  i,i,i,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,i,i,i,i
+db  i,i,i,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,i,i,i,i
+db  i,i,i,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,i,i,i,i
+db  i,i,i,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,i,i,i,i
+db  i,i,i,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,i,i,i,i
+db  i,i,i,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,i,i,i,i
+db  i,i,i,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,i,i,i,i
+db  i,i,i,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,i,i,i,i
+db  i,i,i,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,i,i,i,i
+db  i,i,i,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,i,i,i,i
+db  i,i,i,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,i,i,i,i
+
+global DocumentIconContour
+DocumentIconContour:
+ dd 0

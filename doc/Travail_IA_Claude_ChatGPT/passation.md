@@ -1,8 +1,8 @@
 # Passation — expanseur TLALOC, campagne ACVC
 
-*4 décembre 2026, après le lot 90. Point de départ de la campagne : 415 PASSED. **1 559 PASSED** au lot 90 (T1 et T2). Point fixe 10 945 232 octets. Référence de l'ISA : `LLIR_hardware_support_V8.txt`.*
+*5 décembre 2026, après le lot 99. Point de départ de la campagne : 415 PASSED. **1 614 PASSED** au lot 99 (T1 et T2). Point fixe 11 748 624 octets. Série A : 92 / 99. Série B : **883 / 1 218 justes, 0 plantage, 0 refus à tort** (858 au lot 98, 815 au lot 97, 784 au lot 96, 714 au lot 95, 607 et 104 plantages au lot 94). Référence de l'ISA : `LLIR_hardware_support_V8.txt`.*
 
-Cette passation reprend celle du lot 89. Le détail de chaque lot reste dans les `lotNN_blocs.md` livrés, et dans les notes de conception et de témoins du projet.
+Cette passation reprend celle du lot 98. Le détail de chaque lot reste dans les `lotNN_blocs.md` livrés, et dans les notes de conception et de témoins du projet.
 
 ## 0. Pour reprendre dans une nouvelle session
 
@@ -16,30 +16,93 @@ Cette passation reprend celle du lot 89. Le détail de chaque lot reste dans les
    - `claude/outils/scripts_session_lot70.md` (`ed.py`) ;
    - `claude/outils/scripts_session_lot77.md` : `autocomp.sh` et `deux_compilateurs.sh` avec BIND, `tous_temoins.sh` sur le répertoire, `pile_t2.py` avec SIGSEGV, `faire_lot.sh`, `diff_vers_blocs.py` ;
    - `claude/outils/scripts_session_lot80.md` : `localise.py` et `trace_t1.sh`, pour grouper les plantages de l'expanseur.
-3. Les dernières notes : `claude/conception_lot90.md` et `claude/temoins_lot90.md` ; avant elles, celles des lots 89, 88, 87, 86, 85, 84, 83, 82, 81, 80, 79, 78 et 77.
+   - `claude/outils/scripts_session_lot95.md` : `edc.py`, `trace_b.sh`, `trace_bl.sh`, `iter_b.sh` (série B) ;
+   - `claude/outils/scripts_session_lot96.md` : `SRC=` pour `autocomp.sh` et `deux_compilateurs.sh`, `iter_b.sh` à motif, durées mesurées.
+   - `claude/outils/scripts_session_lot98.md` : `faire_lot.sh` sur `bin/` et `tests_TLALOC/`, un nom de campagne par essai `iter_b.sh`, contrôles du frontal sur les sources de TLALOC.
+3. Les dernières notes : `claude/conception_lot99.md` et `claude/temoins_lot99.md` ; avant elles, celles des lots 98, 97, 96, 95, 94, 93, 92, 91, 90, 89, 88, 87, 86, 85, 84, 83, 82, 81, 80, 79, 78 et 77.
 
 ### 0.2 Remise en route
 
-1. Remonter l'environnement (section 3), environ 25 minutes.
+1. Remonter l'environnement (section 3), environ 25 minutes. Le harnais et les scripts sont dans le projet (`claude/outils/`), à recopier tels quels.
 2. Vérifier les chiffres du dernier lot appliqué (section 1).
 3. Repasser les témoins avec `tous_temoins.sh`.
 
-### 0.3 Où en sont les lots (4 décembre)
+### 0.3 Où en sont les lots (5 décembre)
 
 - **Lots 1 à 76 : appliqués par l'utilisateur et poussés.** Le dépôt GitHub est à `45b7b5d` (« acvc C 1300 tests passés »), soit le lot 76. Résumé de chaque lot en section 1.
-- **Lots 77 à 89 : appliqués par l'utilisateur** (3 et 4 décembre) ; commits locaux `0be575c`, `3aa62c4`, `294ad37`, `82eb9f0`, `62424c4`, `4316f45`, `0926198`, `4c19f79`, `b6f283d`, `920fe2f`, `2b0276c`, `e3455eb`, `655ad44`. Notes des lots 83 à 89 validées. Consigne du 3 décembre : passer les tests d'abord ; contrôler là où la sûreté l'exige ; omettre un test quand on prouve qu'il est inutile. Le lot 77 est poussé (`a450d7f`).
+- **Lots 77 à 91 : appliqués par l'utilisateur** (3 et 4 décembre) ; commits locaux `0be575c`, `3aa62c4`, `294ad37`, `82eb9f0`, `62424c4`, `4316f45`, `0926198`, `4c19f79`, `b6f283d`, `920fe2f`, `2b0276c`, `e3455eb`, `655ad44`, `7661546`, `87cc446`. Notes des lots 83 à 92 validées ; lot 91 confirmé chez l'utilisateur (1 571 PASSED). Consigne du 4 décembre (lot 92 validé) : continuer jusqu'à épuisement des tests relevant de la série C. Consigne du 3 décembre : passer les tests d'abord ; contrôler là où la sûreté l'exige ; omettre un test quand on prouve qu'il est inutile. Le lot 77 est poussé (`a450d7f`).
 - **Harnais** (hors dépôt, dans `acvc_campagne/`) : `campagne_acvc.py` (règle du lot 78 : refus LRM 10.3 d'un test à `APPLICABILITY CRITERIA` → `NA_REJET`), `macros_tlaloc.dfs`, `fcndecl_tlaloc.ada`, aussi dans `claude/outils/`.
-- **Lot 90, livré** : `lot90/lot90.patch` sur `655ad44` (lot 89), `lot90/lot90_blocs.md`, note `claude/conception_lot90.md`, témoins `claude/temoins_lot90.md`, commit local `7661546`.
-  - Clauses de représentation, chapitre 13. Clause de record alignée (`EST_REP_ALIGNEE`, `DISPOSITION_ALIGNEE`) : disposition ordinaire aux octets de la clause ; `HAS_RECORD_REP` ne désigne plus que le modèle compact. Changement de représentation par conversion (LRM 13.6), copie composant par composant. `'SIZE` posé sur la vue complète d'un privé ; conversion non contrôlée vers un scalaire à `'SIZE` réduit (champ extrait). Collection à `'STORAGE_SIZE` (`ALLOCATEURS.ALLOUER`, `STORAGE_ERROR`). Instance déclarée dans une spécification générique : corps refait à la copie (`GEN_SUBS.RECOPIER_INSTANCE`).
-  - Résultats : **1 559 / 1 559** (T1 `camp_90c` et T2 `camp_90ct2`, +22, 0 perdu), 172 témoins (+ `repalig1`, `taille1`, `collect1`, `geninst10`).
-  - Point fixe 10 945 232 octets ; `T_b` = T2t, `T_a` ≠ T2t expliqué (un `SD` → `SQ`) ; fasmg 10 954 808 octets en 22 passes.
-- **Suite** (plan de fin de série, convenu le 3 décembre) :
+- **Lot 91** (appliqué) : discriminants et contraintes des composants ; 1 571 (+12), 176 témoins ; note `claude/conception_lot91.md`.
+- **Lot 92** (note validée) : types dérivés et agrégats ; 1 591 (+20), 181 témoins ; commit local `ea588fa`, note `claude/conception_lot92.md`.
+- **Lot 93, livré** : `lot93/lot93.patch` sur `ea588fa` (lot 92), `lot93/lot93_blocs.md`, note `claude/conception_lot93.md`, témoins `claude/temoins_lot93.md`, commit local `70fda17`, harnais `claude/outils/campagne_acvc.py`.
+  - Traîne de la série C, petites familles. `SUBTYPE S IS T` ne renomme plus aucun nœud partagé (frontal), `CODE_SUBTYPE_DECL` en enveloppe ; sous-type contraint d'un privé non complété ; discriminant d'un formel nommé par l'actuel (`NOM_DESIGNATEUR`) ; marques en nom développé (`NOM_SIMPLE`) ; agrégats : sous-type d'indice d'une définition contrainte, contrôle des choix en une dimension (`CONTROLE_1D_STATIQUE`), bornes relues dans un patron (`CODE_AGGREGATE_INFO`, `INFO_PATRON`), intervalle nul, chaîne parenthésée (`CONTROLE_BAS_PARENTHESE`), appel par renommage ; contrainte record avant la valeur initiale (`PRE_EVALUER_CONTRAINTE`) ; paramètres des englobants d'une sous-unité ; bornes fixes d'un flottant ; `'MANTISSA` d'un fixe (LRM 3.5.9) ; `P.'C'` ; `"And"` ; `P.C` composite en contexte adresse.
+  - Résultats : **1 607 / 1 607** (T1 `camp_93h` et T2 `camp_93ht2`, +16, 0 perdu ; c24113w/x/y et c46012s en `NA_REJET` par le harnais), 184 témoins (+ `soustype2`, `agrindice1`, `divers93`).
+  - Point fixe 11 269 904 octets ; `T_b` = T2t, `T_a` ≠ T2t expliqué (bornes d'indice lues dans les patrons ; `ATTR_NBR` ne renomme plus `LINE_IDX`) ; fasmg 11 279 608 octets en 23 passes.
+- **Lot 93, confirmé chez l'utilisateur** (1 606 avec l'ancien harnais ; 1 607 avec celui du lot 93). Consigne du 4 décembre au soir : traiter les quatre points indispensables (code faux, CONSTRAINT_ERROR à tort, plantages des dérivés de formels, contrôle de variante), puis examiner les séries B et A. Le tasking viendra plus tard ; indices de 64 bits, énumérations de plus de 256 littéraux, unité `STANDARD`, bibliothèque et `DELAY` sont laissés de côté.
+- **Lot 94, livré** : `lot94/lot94.patch` sur `70fda17` (lot 93), `lot94/lot94_blocs.md`, note `claude/conception_lot94.md`, témoins `claude/temoins_lot94.md`, commit local `e3fc9ec`, harnais `claude/outils/campagne_acvc.py` (`--serie a`, `.ads`/`.adb`) et `claude/outils/b_campagne.py` (série B, neuf).
+  - Contraintes des composants dans l'ordre (`INSERE_LES_CHAMPS`) ; chemin complet des objets dans un namespace de paquetage (`DANS_PAQUETAGE`) ; une évaluation par objet (`ELABORER_ACCES_ANONYME`, `ELABORER_COMPOSANT_ANONYME`, `PRE_EVALUER_CONTRAINTE` pour une valeur d'appel, `CHOIX_DE_L_INTERVALLE`) ; dérivés de formels (frontal `COMPLETER_DERIVE_DE_FORMEL`, bornes entières lues dans le patron du formel, `'SMALL` flottant par le modèle) ; contrôle de variante (`CONTROLE_VARIANTE`) ; `'AFT` d'un fixe (frontal, LRM 3.5.10).
+  - Résultats : **1 614 / 1 614** (T1 `camp_94n`, T2 `camp_94nt2`, +7, 0 perdu), 195 témoins (+ `ordre94`, `divers94`).
+  - Point fixe 11 385 152 octets ; `T_b` = T2t, `T_a` ≠ T2t expliqué (59 contrôles de variante dans `IDL.PAR_PHASE`, un sous-type composant anonyme) ; fasmg 11 394 960 octets en 23 passes.
+  - Série A (`camp_94n_a2`) : 92 / 99. Série B (`camp_94n`, `resultats_b.tsv`, `RAPPORT_B.txt`) : 599 + 8 justes, 61 arrêts syntaxiques, 1 refus à tort, 445 manques, 104 plantages du frontal (`conception_lot94.md` § 7).
+- **Consignes du 5 décembre.**
+  - Série B examinée (`conception_lot95.md` § 1 à 4). Ordre validé : plantages du frontal, puis concordance des actuels génériques, puis types privés.
+  - **La campagne B entre dans le critère d'acceptation de chaque lot**, sur T1 seulement (`compare_b.py`, § 2).
+- **Lot 95, livré** : `lot95/lot95.patch` sur `e3fc9ec` (lot 94), `lot95/lot95_blocs.md`, note `claude/conception_lot95.md`, témoins `claude/temoins_lot95.md`, commit local `d288925`, harnais `claude/outils/b_campagne.py` (plantage de l’expanseur = B_MANQUE) et `claude/outils/compare_b.py` (neuf), scripts `claude/outils/scripts_session_lot95.md`.
+  - Plantages du frontal : `IDL.A_ATTRIBUT` ; gardes sur les définitions en erreur, les noms illégaux, UARITH ; erreurs signalées au lieu de lever ; instanciation circulaire (arcs d'instanciation) ; type circulaire.
+  - Concordance des actuels génériques, LRM 12.3.2 à 12.3.5 : `INSTANT.VERIFIER_ACTUEL_TYPE`. Seuls les types de base et le caractère contraint sont contrôlés ; l'égalité des contraintes relève de l'instanciation.
+  - Types privés avant leur déclaration complète, LRM 7.4.1 : `REQ_UTIL.EST_EN_ATTENTE`, en dix lieux.
+  - Expanseur : composant d'article d'un type dérivé d'un privé hors du paquetage (`FULL_TYPE_VIEW`).
+  - Résultats :
+    - séries C et A : **1 614 / 1 614** (T1 `camp_95q`, T2 `camp_95qt2`, 0 perdu) ; série A 92 / 99 ;
+    - série B : 704 + 10 justes, 442 manques, 0 plantage (+107 justes, −104 plantages) ;
+    - 196 témoins (+ `legal95`).
+  - Point fixe 11 447 984 octets ; `T_a` = T2t, `T_b` = T2t ; fasmg 11 457 744 octets en 23 passes.
+- **Lot 95, appliqué et poussé par l'utilisateur** (5 décembre, commit `062874b`, « acvc série C fin série B début »). Les références du lot 95 ont été rejouées dans la session du lot 96 : `camp_95r` (C 1 614, B 704 + 10), `camp_95r_a` (A 92 / 99), point fixe 11 447 984 octets retrouvé.
+- **Note du lot 96 validée** (5 décembre) : opérateurs (6.7), variable exigée (5.2, 6.4.1, 12.3.1), types limités (7.4.4), dans cet ordre.
+- **Lot 96, livré** : `lot96/lot96.patch` sur `062874b` (lot 95), `lot96/lot96_blocs.md`, note `claude/conception_lot96.md`, témoins `claude/temoins_lot96.md`, commit local `acad516`, scripts `claude/outils/scripts_session_lot96.md`.
+  - Tout dans le frontal. `NOD_WALK.VERIFIER_OPERATEUR` (6.7) ; `REQ_UTIL.EST_VARIABLE` aux affectations, aux actuels `out` / `in out` (`RED_SUBP.RESOLVE_SUBP_PARAMETERS`) et aux objets génériques `in out` ; articles limités par leurs composants, dans la vue du composite (`COMPOSANT_LIMITE_ICI`, LRM 7.4.2) ; `"="` prédéfini d'un composite limité par un privé en attente, jugé à l'emploi (`RED_SUBP.VERIFIER_EGALITE_LIMITEE`) ; paramètres `out` d'un type limité (`VERIFIER_PARAMETRES_OUT`) ; complétion d'un privé (`VERIFIER_COMPLETION`).
+  - Résultats :
+    - séries C et A : **1 614 / 1 614** (T1 `camp_96m`, T2 `camp_96mt2b`, 0 perdu) ; série A 92 / 99 ;
+    - série B : **774 + 10 justes**, 372 manques, 0 plantage (+70 justes ; lignes `ERROR` manquées 2 866 → 2 077) ; **référence B du lot 97 : `camp_96m/resultats_b.tsv`, copie `claude/outils/resultats_b_lot96.tsv`** ;
+    - 186 / 196 témoins avec T1 et T2 (+ `legal96` ; `der4`, `neq1`, `neq2`, `geninst5` récrits : ils étaient illégaux, LRM 6.7).
+  - Point fixe 11 516 216 octets ; `T_a` = T2t, `T_b` = T2t ; fasmg 11 525 976 octets en 23 passes.
+- **Lot 96, appliqué par l'utilisateur** (5 décembre, 17 h 43 : « patché ici et recompilé »). Consigne : poursuivre au lot 97 dans l'ordre proposé (`conception_lot96.md` § 11).
+- **Lot 97, livré** : `lot97/lot97.patch` sur `acad516` (lot 96), `lot97/lot97_blocs.md`, note `claude/conception_lot97.md`, témoins `claude/temoins_lot97.md`, commit local `7881868`.
+  - Frontal : conformité des parties formelles et discriminantes (`DEF_UTIL.IS_COMPATIBLE_EXPRESSION`, qui était un stub ; mode `in` écrit ou non ; partie discriminante répétée ; sous-unité contre sa souche, `NOD_WALK.CORPS_DE_SOUS_UNITE`) ; marque d'une conversion en actuel `out` ; renommage d'objet (objet exigé, `EST_VARIABLE (CONSTANTE_PERMISE)`) ; modes des renommages et des sous-programmes formels (`HOM_UNIT.MEMES_MODES`) ; sous-composant dépendant d'un discriminant (`REQ_UTIL.DEPEND_DE_DISCRIMINANT`, renommage et objet générique `in out`) ; choix statiques d'agrégat (`AGGRESO.CONTROLER_CHOIX`) ; types incomplets (`REQ_UTIL.INCOMPLET_EN_ATTENTE`).
+  - `ERR_PHASE` : marge du `^ col` bornée à 300 (b22001a : 60 s → 70 ms).
+  - Résultats :
+    - séries C et A : **1 614 / 1 614** (T1 `camp_97n`, T2 `camp_97nt2`, 0 perdu) ; série A 92 / 99 ;
+    - série B : **802 + 13 justes**, 341 manques, 0 plantage (+31 ; lignes `ERROR` manquées 2 077 → 1 557) ; **référence B du lot 98 : `claude/outils/resultats_b_lot97.tsv`** ;
+    - 187 / 197 témoins avec T1 et T2 (+ `legal97`).
+  - Point fixe 11 619 200 octets ; `T_a` = T2t, `T_b` = T2t ; fasmg 11 628 976 octets en 23 passes.
+- **Lot 97, appliqué par l'utilisateur** (5 décembre : « la recompilation passe, les tests sont en cours en local ; tu peux avancer sur la suite »).
+- **Lot 98, livré** : `lot98/lot98.patch` sur `7881868` (lot 97), `lot98/lot98_blocs.md`, note `claude/conception_lot98.md`, témoins `claude/temoins_lot98.md`, commit local `3c46041`.
+  - Frontal : `goto`, étiquettes, `exit`, `return` (`NOD_WALK.CONTROLER_GOTO`, LRM 5.7 à 5.9) ; lecture d'un paramètre `out` (`REQ_UTIL.VERIFIER_LECTURES`, 6.2 ; renommages suivis ; `'CONSTRAINED` sans déréférencement implicite) ; expressions statiques au sens de 4.9 (`CHK_STAT.EST_STATIQUE`, `VALEUR_STATIQUE`, `INTERVALLE_STATIQUE`) exigées aux choix de `case` et de variante, aux nombres nommés, aux bornes, `delta` et `digits` des types, aux choix d'agrégat. `SM_VALUE` ne change pas.
+  - Sources rendues conformes à 6.2 : `bin/text_io.adb` (`DIV_MOD`), `expander-declarations-types_decls.adb` (`STATIC_BOUND_VALUE`), témoins `d6fin1`, `recdyn2d1`.
+  - Résultats :
+    - séries C et A : **1 614 / 1 614** (T1 `camp_98g`, T2 `camp_98ht2`, 0 perdu) ; série A 92 / 99 (`camp_98h_a`) ;
+    - série B : **845 + 13 justes**, 298 manques, 0 plantage (+43 ; lignes `ERROR` manquées 1 557 → 1 241) ; **référence B du lot 99 : `claude/outils/resultats_b_lot98.tsv`** (`camp_98f`) ;
+    - 188 / 198 témoins avec T1 et T2 (+ `legal98`).
+  - Point fixe 11 690 240 octets ; `T_a` = T2t, `T_b` = T2t ; fasmg 11 700 112 octets en 23 passes.
+  - Défaut révélé (expanseur, antérieur) : renommage d'un formel tableau non contraint, bornes lues au hasard (`conception_lot98.md` § 8).
+- **Lot 98, vu par l'utilisateur** (5 décembre au soir : « on poursuit sur le lot 99 suivant ton plan »).
+- **Lot 99, livré** : `lot99/lot99.patch` sur `3c46041` (lot 98), `lot99/lot99_blocs.md`, note `claude/conception_lot99.md`, témoins `claude/temoins_lot99.md`, commit local `70e3b6c`.
+  - Frontal : usage des types privés formels sans discriminants (12.3.2, AI-00037 : `REQ_UTIL.MARQUER_USAGE_FORMEL`, `CONTROLER_ACTUEL_NON_CONTRAINT`, instanciations en attente du corps, propagation aux formels englobants et aux copies d'instance) ; paquetage générique interne sans corps exigé (`GEN_SUBS.EXIGE_UN_CORPS`) ; composants et désignés comparés au sous-type actuel (12.3.4, 12.3.5 : `INSTANT.SOUS_TYPES_ACTUELS`) ; `others` d'un agrégat tableau selon le contexte (4.3.2 : `REQ_UTIL.CONTROLER_OTHERS`, `H.RETURN_SUBTYPE`, agrégat retourné résolu au sous-type du résultat), contrainte statique avec d'autres choix, choix nul seul.
+  - Expanseur : renommage d'un formel tableau, bornes lues dans son doublet (`CODE_RENAMES_OBJ_DECL`).
+  - Témoins : `aggoth1` récrit (bornes dynamiques avec `others` et d'autres choix, illégal), `legal99` nouveau.
+  - Résultats :
+    - séries C et A : **1 614 / 1 614** (T1 `camp_99m`, T2 `camp_99mt2`, 0 perdu) ; série A 92 / 99 (`camp_99m_a`) ;
+    - série B : **870 + 13 justes**, 274 manques, 0 refus à tort, 0 plantage (+25 ; lignes `ERROR` manquées 1 241 → 1 030) ; **référence B du lot 100 : `claude/outils/resultats_b_lot99.tsv`** (`camp_99l`) ;
+    - 189 / 199 témoins avec T1 et T2 (+ `legal99` ; `aggoth1` récrit).
+  - Point fixe 11 748 624 octets ; `T_a` = T2t, `T_b` = T2t ; fasmg 11 758 416 octets en 23 passes.
+  - Défauts anciens révélés (expanseur) : objet formel nommé dans un agrégat ou un allocateur qualifié de la spécification d'une instance ; `NEW T'(X)` composite ; `RETURN A (1)` d'un tableau formel de composites (`conception_lot99.md` § 8).
+- **Suite (ancienne, plan de fin de série C du 3 décembre)** :
   1. plantages de l'expanseur restants (11 hors chapitre 13) : `conception_lot83.md` § 5 ;
   2. contrôles absents (« NOT RAISED », 44 au lot 85, `conception_lot84.md` § 8 moins c39006*) ;
   3. ~~représentation, chapitre 13~~ : fait au lot 90 ;
   4. traîne des résultats faux.
   Autres sujets en attente :
-  - défaut chaîne d'un composant élaboré deux fois (symbole dupliqué, essai `strdef1`, c43106a) ;
+  - défaut chaîne d'un composant élaboré deux fois (symbole dupliqué, essai `strdef1` ; le cas d'agrégat c43106a est réglé au lot 92) ;
   - restes des génériques (`conception_lot78.md` § 6) : `SUBTYPE S IS T` sans contrainte (`XD_SOURCE_NAME`), type dérivé d'un formel.
 
 ### 0.4 Principes rappelés par l'utilisateur
@@ -108,7 +171,7 @@ Cette passation reprend celle du lot 89. Le détail de chaque lot reste dans les
 51. le patron dit la contrainte ;
 52. D6 : littéral chaîne actuel d'un formel contraint.
 
-### Lots 53 à 90
+### Lots 53 à 99
 
 53. Dette D6, trois restes : sous-agrégat répété, composant 2-D en opérande, sous-type composant anonyme.
 54. c52008b : tableau non contraint de records dynamiques en composant.
@@ -144,7 +207,16 @@ Cette passation reprend celle du lot 89. Le détail de chaque lot reste dans les
 87. Test d'élaboration omis, accès nuls implicites, `'VALUE`, compatibilité des intervalles, discriminants.
 88. Bornes des littéraux chaîne et de « & », contraintes d'accès anonymes, tranches, recouvrements.
 89. Qualification, « & » à composants non scalaires, paramètres tableau, agrégats contrôlés avant écriture.
-90. **Clauses de représentation (chapitre 13) : records alignés, changement de représentation, `'SIZE`, `'STORAGE_SIZE`, instance dans une spécification générique.**
+90. Clauses de représentation (chapitre 13) : records alignés, changement de représentation, `'SIZE`, `'STORAGE_SIZE`, instance dans une spécification générique.
+91. Discriminants et contraintes des composants : affectations et valeurs initiales contrôlées, composants à intervalle dynamique, compatibilité avec la marque.
+92. Types dérivés et agrégats : attributs des dérivés, fixes à bornes dynamiques, compatibilité des dérivés et des accès à tableau, bornes des sous-agrégats (parenthésés, dynamiques, dimension nulle).
+93. Traîne de la série C : sous-types sans contrainte (aucun nœud renommé), sous-types d'indice et bornes des agrégats, ordre d'élaboration, réels, noms et opérateurs.
+94. Ordre d'élaboration des contraintes, homographes dans un paquetage, une évaluation par objet, dérivés de formels génériques, contrôle de variante, `'AFT` ; harnais des séries A et B.
+95. Série B : plus aucun plantage du frontal ; concordance des actuels génériques (12.3.2 à 12.3.5) ; types privés avant leur déclaration complète (7.4.1).
+96. Série B : déclarations d'opérateurs (6.7) ; variable exigée (5.2, 6.4.1, 12.3.1) ; types limités (7.4.2, 7.4.4).
+97. Série B : conformité (6.3.1) ; renommages (8.5, 12.3.6) ; sous-composants dépendant d'un discriminant (8.5, 12.3.1) ; choix d'agrégat (4.3.2) ; types incomplets (3.8.1).
+98. Série B : `goto`, `exit`, `return` (5.7 à 5.9) ; lecture d'un paramètre `out` (6.2) ; expressions statiques (4.9).
+99. **Série B : usage des types formels (12.3.2), composants et désignés des formels (12.3.4, 12.3.5), `others` selon le contexte (4.3.2) ; renommage d'un formel tableau (expanseur).**
 
 **Où se trouve quoi dans `EXPANDER.EXPRESSIONS` (depuis le lot 56).**
 
@@ -170,24 +242,33 @@ Cette passation reprend celle du lot 89. Le détail de chaque lot reste dans les
 - `conception_lot86.md` (alias en avant, `STANDARD` utilisateur, accès nul, discriminants ; suite, § 7) ;
 - `conception_lot87.md` à `conception_lot89.md` (contrôles) ;
 - `conception_lot90.md` (représentation : modèle aligné, changement de représentation, collections ; limites, § 6) ;
+- `conception_lot91.md` (discriminants, composants à intervalle dynamique, compatibilités ; suite c37, § 9) ;
+- `conception_lot92.md` (types dérivés, fixes à bornes dynamiques, sous-agrégats ; suite, § 8) ;
+- `conception_lot93.md` (traîne de la série C ; reste de la série C classé, § 8) ;
+- `conception_lot94.md` (quatre points indispensables ; séries A et B, § 7 ; suite, § 8) ;
+- `conception_lot95.md` (série B : classement, plantages, actuels génériques, types privés ; suite, § 8) ;
+- `conception_lot96.md` (série B : opérateurs, variable exigée, types limités et leur vue ; suite, § 11) ;
+- `conception_lot97.md` (série B : conformité, renommages, dépendance des discriminants, agrégats, incomplets ; suite, § 10) ;
+- `conception_lot98.md` (série B : `goto`, `exit`, `return`, lecture d'un `out`, expressions statiques ; défaut du renommage d'un formel tableau, § 8 ; suite, § 10) ;
+- `conception_lot99.md` (série B : usage des formels, sous-types des formels, `others` ; renommage d'un formel tableau ; défauts d'instance, § 8 ; suite, § 9) ;
 - `conception_controles_intervalle.md` ;
 - `conception_runtime_fichiers.md` (lot 71) ;
 - `conception_macros_adresses.md` (lot 72) ;
 - `conception_lot73.md`, `conception_lot74.md`, `conception_lot76.md`.
 
-Les notes de témoins vont de `temoins.md` à `temoins_lot90.md`.
+Les notes de témoins vont de `temoins.md` à `temoins_lot99.md`.
 
 **Chiffres de référence** (PASSED, T1 et T2 identiques sauf mention) :
 
-| Lot | 15 | 30 | 45 | 52 | 55-57 | 59 | 62 | 64 | 65 | 66 | 67 | 68 | 69 | 70 | 71 | harnais 72 | 72 | 73 | 74 | 75 | 76 | 77 | 78 | 79 | 80 | 81 | 82 | 83 | 84 | 85 | 86 | 87 | 88 | 89 | 90 |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| PASSED | 635 | 765 | 933 | 974 | 979 | 1 021 | 1 063 | 1 114 | 1 177 | 1 214 | 1 243 | 1 252 | 1 258 | 1 265 | 1 296 | 1 332 | 1 364 | 1 375 | 1 377 | 1 377 | 1 383 | 1 406 | 1 416 | 1 420 | 1 434 | 1 443 | 1 448 | 1 452 | 1 466 | 1 471 | 1 479 | 1 496 | 1 517 | 1 537 | **1 559** |
+| Lot | 15 | 30 | 45 | 52 | 55-57 | 59 | 62 | 64 | 65 | 66 | 67 | 68 | 69 | 70 | 71 | harnais 72 | 72 | 73 | 74 | 75 | 76 | 77 | 78 | 79 | 80 | 81 | 82 | 83 | 84 | 85 | 86 | 87 | 88 | 89 | 90 | 91 | 92 | 93 | 94 | 95 | 96 | 97 | 98 | 99 |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| PASSED | 635 | 765 | 933 | 974 | 979 | 1 021 | 1 063 | 1 114 | 1 177 | 1 214 | 1 243 | 1 252 | 1 258 | 1 265 | 1 296 | 1 332 | 1 364 | 1 375 | 1 377 | 1 377 | 1 383 | 1 406 | 1 416 | 1 420 | 1 434 | 1 443 | 1 448 | 1 452 | 1 466 | 1 471 | 1 479 | 1 496 | 1 517 | 1 537 | 1 559 | 1 571 | 1 591 | 1 607 | 1 614 | 1 614 | 1 614 | 1 614 | 1 614 | **1 614** |
 
 Points fixes successifs, en octets :
 
-| Lot | 62 | 66 | 69 | 70 | 71 | 72 | 73 | 74 | 75 | 76 | 77 | 78 | 79 | 80 | 81 | 82 | 83 | 84 | 85 | 86 | 87 | 88 | 89 | 90 |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| Point fixe | 9 918 608 | 10 135 144 | 10 249 216 | 9 911 184 | 9 945 992 | 9 942 688 | 10 004 016 | 10 009 312 | 10 009 312 | 10 018 024 | 10 045 424 | 10 088 624 | 10 079 400 | 10 100 256 | 10 105 496 | 10 145 608 | 10 196 784 | 10 255 712 | 10 362 896 | 10 408 424 | 10 484 504 | 10 720 168 | 10 828 424 | 10 945 232 |
+| Lot | 62 | 66 | 69 | 70 | 71 | 72 | 73 | 74 | 75 | 76 | 77 | 78 | 79 | 80 | 81 | 82 | 83 | 84 | 85 | 86 | 87 | 88 | 89 | 90 | 91 | 92 | 93 | 94 | 95 | 96 | 97 | 98 | 99 |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| Point fixe | 9 918 608 | 10 135 144 | 10 249 216 | 9 911 184 | 9 945 992 | 9 942 688 | 10 004 016 | 10 009 312 | 10 009 312 | 10 018 024 | 10 045 424 | 10 088 624 | 10 079 400 | 10 100 256 | 10 105 496 | 10 145 608 | 10 196 784 | 10 255 712 | 10 362 896 | 10 408 424 | 10 484 504 | 10 720 168 | 10 828 424 | 10 945 232 | 11 029 328 | 11 186 712 | 11 269 904 | 11 385 152 | 11 447 984 | 11 516 216 | 11 619 200 | 11 690 240 | 11 748 624 |
 
 Remarques sur les campagnes :
 
@@ -209,6 +290,15 @@ Remarques sur les campagnes :
 - **Lot 88.** Gagnés : c36204b, c36304a, c37210a, c37211e, c41204a, c42005a, c42006a, c42007a…e, c43205e, c45342a, c45344a, c48008b, c48008d, c52102a…d. Le prototype d'une correction en ligne des bornes de « & » faisait 13,1 Mo (+25 %) : correction déplacée dans `CONCAT_STRING`.
 - **Lot 89.** Gagnés : c32117a, c37008a, c45343a, c45345a/c/d, c45347a…d, c46054a, c47007a, c48009e/f, c52012a/b, c61008a, c62009a, c64104c, c64105a.
 - **Lot 90.** Gagnés : c46051c, cd1009a/h/i/n/o/p/q/x/y/z, cd3014f, cd3015e/f/k, cd4041a, cd4051a/b/c, cd4061a, cd7204c, cd7205c. Tous les tests `cd` à verdict passent, hors tasking, retirés et cd7101g.
+- **Lot 91.** Gagnés : c32113a, c35003a, c35003b, c37003a, c37005a, c37008c, c37207a, c37208b, c37209b, c37214a, c37216a, c37405a. Un essai de contrôle à l'élaboration du type faisait perdre c37213a/b/e/f/j/k : retiré.
+- **Lot 92.** Gagnés : c34003a, c34003c, c34004a, c34004c, c34005u, c34007d, c34007g, c34007p, c34007s, c34011b, c43004b, c43004c, c43106a, c43205f, c43206a, c43208b, c43215b, c45332a, c45523a, c45622a. Un essai imprimait les réels pliés à 17 chiffres : T2 imprime la 17ᵉ autrement (`smallsub1` divergeait) ; remplacé par le quotient machine.
+- **Lot 93.** Gagnés : c32001c, c35704a, c35704d, c35902b, c36004a, c36174a, c41320a, c42007f, c52101a, c64005d, c67002b, c74209a, c85013a, cc1301a, cc3240a, cc3605a ; c24113w/x/y et c46012s deviennent `NA_REJET` (harnais : rejet demandé par les critères d'applicabilité). Deux essais lisaient les bornes d'indice dans l'agrégat lui-même ou dans le bloc info d'un opérande : c43214a et c61008a perdus, corrigés (drapeau `INFO_PATRON`).
+- **Lot 94.** Gagnés : c32001d, c32001e, c32107a, c37010a, c41304b, c83024a, cc1227a ; c38102e passe de COMPIL_PLANTE à FAILED. Un premier essai, `T1_94m`, sans le correctif de `'AFT`, donnait les mêmes 1 614.
+- **Lot 95.** Série C inchangée (1 614, aucun test C n'était visé). Série B : 107 tests gagnés (liste par `compare_b.py camp_94n/resultats_b.tsv camp_95q/resultats_b.tsv`). Trois essais intermédiaires rejetaient des programmes légaux (17, toute la campagne, puis 23 tests C) : corrigés avant livraison (`conception_lot95.md` § 7).
+- **Lot 96.** Série C inchangée (1 614). Série B : 70 tests gagnés (`compare_b.py camp_95r/resultats_b.tsv camp_96m/resultats_b.tsv`). Trois essais intermédiaires refusaient des programmes légaux (c74210a, c74409b ; c74401e, c74401q ; lignes OK de b74201a) : corrigés avant livraison (`conception_lot96.md` § 9).
+- **Lot 99.** Série C inchangée (1 614). Série B : 25 tests gagnés (`compare_b.py resultats_b_lot98.tsv camp_99l/resultats_b.tsv`), dont b43202b, seul B_REFUS_OK du lot 98. Deux essais intermédiaires faisaient passer bc3205f et b43203b en B_REFUS_OK (corps exigé à tort, `return` à choix nommés), deux autres refusaient bc3404b et bc3502g (sous-type actuel perdu) : corrigés avant livraison (`conception_lot99.md` § 7).
+- **Lot 98.** Série C inchangée (1 614). Série B : 43 tests gagnés (`compare_b.py resultats_b_lot97.tsv camp_98f/resultats_b.tsv`). Un essai intermédiaire rendait indisponibles les génériques de TEXT_IO (corps de TEXT_IO lisant un `out`) : corrigé avant livraison (`conception_lot98.md` § 6, 7).
+- **Lot 97.** Série C inchangée (1 614). Série B : 31 tests gagnés (`compare_b.py resultats_b_lot96.tsv camp_97n/resultats_b.tsv`). Quatre essais intermédiaires perdaient des tests (génériques de TEXT_IO indisponibles, ca2011b, cinq tests à contrainte de discriminant sur un incomplet) : corrigés avant livraison (`conception_lot97.md` § 7).
 - **Divergences T1/T2.** c36202c seul (gnat : `'VALUE` hors INTEGER). cc1304b et cc1018a alternaient entre FAILED et EXEC_EXCEPTION.
 
 ## 2. Règles de travail convenues
@@ -226,6 +316,7 @@ Remarques sur les campagnes :
   - Point fixe T2 = T3.
   - « Mêmes sources, deux compilateurs » : `T_b` = T2t ; tout `T_a` ≠ T2t doit être expliqué.
   - fasmg assemble TLALOC entier (`-p50`).
+  - **Campagne B sur T1 (depuis le lot 95)**, pour tout lot : `compare_b.py` contre le `resultats_b.tsv` du lot précédent (lot 99 : `camp_99l`, copié dans le projet sous `claude/outils/resultats_b_lot99.tsv` ; le rejouer sur un T1 du lot 99 doit redonner 870 + 13 justes). b22001a ne frôle plus le délai depuis le lot 97. Aucun test ne quitte B_PASSED ou B_PASSED_PLUS, B_REFUS_OK ne croît pas, les plantages et dépassements de délai ne croissent pas. `--jobs 2` (avec 4, b22001a, 58 s, peut dépasser le délai de 60 s).
 - **Amorçage chez l'utilisateur.** Il compile les sources d'un lot (runtime compris) avec son T2 du lot précédent : pas de construction que ce T2 compile mal (§ 0.4).
 - **Avant de coder une zone nouvelle,** une courte note de conception validée. Un prototype non livré peut mesurer le gain avant validation.
 - **Contraintes Ada 83 du frontal.**
@@ -233,6 +324,9 @@ Remarques sur les campagnes :
   - Pas de `**` dans les intervalles NATURAL.
   - Plusieurs choix d'un agrégat doivent être statiques.
   - Choix nommés avec `others` seulement dans certains contextes.
+  - Pas de lecture d'un formel `out` (lot 98 ; gnat l'accepte, TLALOC la refuse) : `in out` ou variable locale.
+  - Pas de conversion, de forme de contrôle ni de test d'appartenance là où une expression statique est exigée (lot 98).
+  - `others` d'un agrégat tableau seulement dans un contexte contraint ; avec d'autres choix, contrainte statique ; choix nommés avec `others` seulement en paramètre, en résultat ou qualifiés (lot 99, déjà vrai de l'Ada 83).
 
 ## 3. Remonter l'environnement
 
@@ -261,11 +355,15 @@ Disposition, avec `R=/home/claude` :
 | `autocomp.sh <T1.exe> [racine]` | T1 → T2t, T2 → T3, avec `BIND TLALOC` par chaque compilateur ; `cmp` (« POINT FIXE OK ») |
 | `deux_compilateurs.sh <T2_ancien> <T2t> [racine]` | `T_a`, `T_b` (« mêmes sources, deux compilateurs »), avec BIND |
 | `temoin.sh fichier.ada [UNITE] [nb_lignes]` | passe un témoin (`C=` campagne, `T1=` exécutable) ; compile d'abord les unités `<témoin>_0.ada`… |
-| `tous_temoins.sh` | tous les témoins du répertoire `$R/temoins` (172 ; neuf fichiers sans verdict REPORT, voir `temoins_lot77.md`) |
+| `tous_temoins.sh` | tous les témoins du répertoire `$R/temoins` (199 au lot 99, résultat attendu « 189 / 199 » : dix fichiers sans verdict REPORT, voir `temoins_lot77.md`) ; `C=` une campagne préparée |
 | `essai_multi.sh UNITE f1.ada …` | compile, lie, exécute un essai dans `/tmp/multi_UNITE` |
 | `essai_acvc.py <campagne> test…` | rejoue des tests ACVC sans toucher à `resultats.tsv` |
-| `faire_lot.sh N "Titre"` | `lotN.patch` et `lotN_blocs.md` dans `$R/livraison/lotN` (blocs de `src/` et, depuis le lot 87, de `bin/`) ; puis `titres.py` ; `git add -N` pour les témoins nouveaux |
+| `faire_lot.sh N "Titre"` | `lotN.patch` et `lotN_blocs.md` dans `$R/livraison/lotN` (blocs de `src/`, `bin/` et, depuis le lot 98, `tests_TLALOC/`) ; puis `titres.py` ; `git add -N` pour les témoins nouveaux |
 | `compare_camp.py ref.tsv nouv.tsv` | PASSED, verdicts, perdus, gagnés |
+| `campagne_acvc.py --serie a --campagne <rep> lance` | série A (lot 94), même protocole que la série C ; campagne à part, préparée comme une campagne C |
+| `b_campagne.py --campagne <rep> lance [--motif RE] [--jobs N]` puis `rapport` | série B (lot 94) ; reprend `tlaloc_bin` et `base_tlaloc` d'une campagne C préparée ; `resultats_b.tsv`, `journaux_b/`, `RAPPORT_B.txt`. Lot 95 : un `.FINC` écrit pendant la compilation signale l'expanseur atteint, donc un plantage de l'expanseur, compté B_MANQUE |
+| `compare_b.py ref.tsv nouv.tsv` | lot 95 : critère B (code de sortie 0 si tenu), transitions, gagnés, perdus |
+| `trace_bl.sh <test> [campagne]`, `iter_b.sh <nom> <liste>` | lot 95 : pile gnat (fichier:ligne) d'un plantage de T1 sur un test B ; rejoue une liste de tests B avec `T1x` |
 | `pile_t2.py` | chaîne d'appels d'un T2 (levée ou SIGSEGV), par gdb et la carte `CODE /MAP` |
 | `localise.py <campagne> [tests]` | rejoue les plantages ; site gnat et message de l'expanseur, à trier par site (lot 80) |
 | `trace_t1.sh <test> [campagne]` | pile gnat décodée d'un plantage de T1 sur un test ACVC (lot 80) |
@@ -355,6 +453,19 @@ Les témoins sont dans `tests_TLALOC/` du dépôt : copier `*.ada` dans `$R/temo
 - Déréférence : `EXPRESSIONS.CONTROLE_ACCES_NUL` là où la valeur d'accès est en sommet de pile (lot 86). Contrainte record : `CODE_RECORD_CONSTRAINT_CHECK` (lot 86).
 - Un nom de type est à émettre avec `REGIONS_PATH` : sans chemin, il ne se résout que dans l'espace de noms du type (lot 77).
 
+**Frontal, série B (lots 95 à 98).**
+- Garde avant un `D()` incertain : `IDL.A_ATTRIBUT (AN, T)` (lot 95).
+- Variable exigée : `REQ_UTIL.EST_VARIABLE (NOM, CONVERSION_PERMISE, SORTIE_PERMISE)`, sur un nom résolu ; il n'écarte que ce qui n'est sûrement pas une variable (lot 96).
+- Caractère limité : `IS_NONLIMITED_TYPE` suit la vue (`GET_BASE_STRUCT`) ; un article est limité par ses composants ; un composite à composant privé limité dont le type complet est visible ici reste limité hors de sa région de déclaration ou s'il n'est pas déclaré dans le paquetage du privé (`COMPOSANT_LIMITE_ICI`, LRM 7.4.2 ; lot 96). `SM_IS_LIMITED` n'est jamais posé.
+- `"="` prédéfini d'un composite limité : déclaré seulement s'il est limité par un privé en attente (`EST_EN_ATTENTE`), jugé à l'emploi (`RED_SUBP.VERIFIER_EGALITE_LIMITEE`) (lot 96).
+- Un renommage est une déclaration de base (Ada 83) : jamais après un corps, dans un témoin comme ailleurs.
+- Conformité (lot 97) : `IS_COMPATIBLE_EXPRESSION` sur des arbres résolus, `SM_DEFN` des noms, symboles comparés par leur texte ; le corps d'une sous-unité n'est pas jugé contre la déclaration (`CORPS_DE_SOUS_UNITE`).
+- Objet, variable, dépendance d'un discriminant : `REQ_UTIL.EST_VARIABLE` (`CONVERSION_PERMISE`, `SORTIE_PERMISE`, `CONSTANTE_PERMISE`) et `DEPEND_DE_DISCRIMINANT` (lot 97).
+- Statique au sens de l'Ada 83 : `CHK_STAT.EST_STATIQUE`, `VALEUR_STATIQUE`, `INTERVALLE_STATIQUE` ; `SM_VALUE` reste la valeur pliée, plus large (conversions, qualifications, `and then`…), dont l'expanseur se sert (lot 98).
+- Lecture et écriture d'un nom : `REQ_UTIL.VERIFIER_LECTURES (E, ECRITURE)` ; instructions d'un corps : `NOD_WALK.CONTROLER_GOTO`, deux passes, appelé pour chaque `DN_BLOCK_BODY` (lot 98).
+- État d'une compilation dans le frontal : variables du corps de `REQ_UTIL` ou d'`INSTANT` (paquetages internes de `SEM_PHASE`, réélaborés à chaque `COMPILE`) ; une `SEQ_TYPE` ne range que des nœuds (pas de position source). Le sous-type actuel d'un formel type n'est pas dans `NODE_HASH` (base seulement) : `INSTANT.SOUS_TYPE_ACTUEL` (lot 99).
+- `H.RETURN_SUBTYPE` : sous-type du résultat de la fonction englobante (lot 99) ; tout agrégat `H_TYPE` doit le nommer (`FIX_WITH`, `SEM_GLOB`).
+
 **Option B, Q1b, marques sur `CD_ALIGNMENT`, agrégats, information d'un composant, constantes différées, `SUBTYPE S IS T` scalaire** : inchangés, voir la passation du lot 76 et les notes de conception.
 
 **Diagnostics.**
@@ -364,13 +475,23 @@ Les témoins sont dans `tests_TLALOC/` du dépôt : copier `*.ada` dans `$R/temo
 
 ## 6. Directions, dans l'ordre
 
-1. Famille la plus nombreuse, discriminants (c37, 11 tests) ; puis types dérivés (c34, 10) et agrégats (c43, 8). Contrôles absents restants (`conception_lot89.md` § 8) : composant de record à intervalle dynamique (c37005a) ; composant de variante absent (c41304b) ; sous-agrégat ou littéral positionnel dans un composant contraint (c42007f, c43205f, c43206a, c43004b/c) ; indices de 64 bits (c43215a/b, c36303a) ; valeur universelle hors du type d'un formel (c46014a) ; tranche cible hors bornes (c52104x, c52103x) ; discriminants (c37008c, c37209b, c32113a ; type incomplet c37214a, c37216a ; objets multiples c32001c/d/e, c37003a).
-2. Plantages restants : accès dérivés (c34007d/g/p/s), `STORAGE_ERROR` sur débordement de pile (cb1010b/c/d), c37213l, c64103a/b ; conversions vers tableau à composants records (c46043a, c46044a) ; unités de bibliothèque nommées `STANDARD` (c86002a/b) ; `SUBTYPE S IS T` d'un formel (cc1301a, cc3605a).
+0. **Lot 100** (lot 99 livré, à appliquer) : `conception_lot99.md` § 9 — accès et incomplets (3.8, 3.8.1, 105 lignes manquées), dérivés (3.4, 87) ; puis les défauts d'instance de l'expanseur (§ 8) ; puis 8.3, 12.1, 4.8 ; puis les sept échecs de la série A ; puis c38102e et c37213l. Le tasking ensuite, selon l'utilisateur.
+1. Reste de la série C hors tasking (43 → 36 échecs ; `conception_lot93.md` § 8, moins le lot 94) : indices et longueurs de 64 bits (c41106a, c43215a, c52103x, c52104x) ; énumération de plus de 256 littéraux (c35106a, format de la table d'images lu par le runtime) ; unité nommée `STANDARD` (c86002a/b) ; génériques (cc1224a, dérivé d'un formel c37213l, c38102e) ; contrôles (c46014a, c45524a/b) ; divers (c83027c, c64103a/b, cb1010b/c/d, c46043a, c46044a, c36204a) ; c96* (`DELAY`) ; bibliothèque (ca1022a, ca3006c/d, ca3009a, ca1105b, ca5006a) ; ce3208a.
+2. Plantages restants : voir le point 1.
 3. Restes de la représentation, sans test ACVC en attente (`conception_lot90.md` § 6) : `PRAGMA PACK`, champs de bits hors du mot unique, changement de représentation d'un record compact ou composite.
 4. Traîne des résultats faux : restes des records dynamiques, symboles introuvables, suites de la conversion vers un type tableau, égalité des records à trous.
 
 ## 7. Autres défauts connus
 
+- **Révélés au lot 99.** Objet générique formel nommé dans un agrégat d'article ou un allocateur qualifié de la spécification d'un paquetage générique : `SM_DEFN` vide dans l'instance (`CODE_USED_OBJECT_ID : DN_VOID`, essai `genrec`) ; `NEW T'(X)`, `T` formel composite : TROU `CODE_QUALIFIED_ALLOCATOR` ; `RETURN A (1)`, `A` d'un formel tableau de composites : `CODE_INDEXED` lit un attribut non entier ; `EXIGE_UN_CORPS` tenait tout générique interne pour une demande de corps (corrigé) ; `return` d'un agrégat à choix nommés et `others` refusé à tort (corrigé).
+- **Révélés au lot 98.** Renommage d'un formel tableau non contraint (`R : TAB RENAMES T`, `T` formel) : bornes lues dans le patron du type non contraint, valeurs quelconques, écritures hors de l'objet (`CODE_RENAMES_OBJ_DECL` ; `conception_lot98.md` § 8) ; `C.T := (OTHERS => X)`, `C.T` composant d'un formel `out` à bornes dépendant d'un discriminant : TROU `CODE_ARRAY_AGGREGATE_OPERAND` ; TEXT_IO et l'expanseur lisaient un formel `out` (corrigé).
+- **Révélés au lot 97.** `IS_COMPATIBLE_EXPRESSION` était un stub (aucune conformité jugée) ; `SM_DEPENDS_ON_DSCRMT` n'est jamais posé ; `ERR_PHASE` écrivait des millions de blancs pour une ligne de plus de 256 caractères (corrigé) ; une spécification lue dans la bibliothèque porte des `DN_TXTREP` : comparer les symboles par leur texte ; après une erreur, un corps peut s'apparier au mauvais homographe (bc1014a).
+- **Révélés au lot 96.** La conversion d'une variable en actuel `out` / `in out` (`SORTIE (INTEGER (N))`, `N` dérivé d'`INTEGER`) produit un code qui plante, déjà au lot 95 (essai `convout1`, `temoins_lot96.md` ; voisin de c64103a/b) ; un type dérivé d'un composite limité est jugé dans sa propre région au lieu d'hériter du caractère limité du parent (b74409a, ligne 26) ; `SM_IS_LIMITED` n'est jamais posé (un article n'était jamais limité : corrigé, `IS_NONLIMITED_TYPE` ne le lit plus pour les articles) ; quatre témoins étaient illégaux (`"="` explicite d'un type non limité) et ont été récrits.
+- **Révélés au lot 95.** L'expanseur plantait sur un article dont un composant est d'un type dérivé d'un privé hors du paquetage (corrigé) ; `IS_NONLIMITED_COMP_LIST` appelle `LIST` sur un `DN_COMP_LIST` (inatteint jusqu'ici ; `EST_EN_ATTENTE` traverse correctement) ; un formel `(N : INTEGER) IS PRIVATE` instancié avec un discriminant `NATURAL` lève CONSTRAINT_ERROR à l'instanciation, comme pour les sous-types composants d'un formel tableau (cc3407a, qui passe) ; à vérifier contre le LRM.
+- **Révélés au lot 94.** `'AFT` plié sur le small et non sur le delta (corrigé) ; un nom simple d'objet englobant pouvait se résoudre dans le namespace d'un paquetage (corrigé) ; la borne d'un choix intervalle d'agrégat alloué était évaluée trois fois (corrigé) ; `INC'MANTISSA`, `INC` incomplet complété par un dérivé de formel flottant, plié avec `LONG_FLOAT` à l'analyse du générique (c38102e) ; le frontal plante sur 104 programmes illégaux de la série B et en accepte trop (§ 7 de la note).
+- **Révélés au lot 93.** La mise en majuscules des symboles d'opérateur (`MAGIC = 'A' - 'A'`) ne faisait rien depuis une conversion du source en majuscules ; une marque en nom développé (`STANDARD.INTEGER`) en indice ou en discriminant faisait planter l'expanseur ; le bloc info d'un opérande agrégat est rempli par ses choix, il ne dit pas la contrainte (c61008a) ; `BORNES_CHOIX` levait CONSTRAINT_ERROR sur une valeur au-delà de 32 bits (c64103c).
+- **Révélés au lot 92.** `AGREGAT_NU` ôtait les parenthèses d'un sous-agrégat sans le noter (bornes `S'FIRST ..` perdues) ; un composant de sous-type contraint d'un privé était copié comme un scalaire (`SD` de l'adresse) ; le témoin `plant1` attendait un glissement interdit (LRM 4.3.1) ; `FLOAT_IO.PUT` de T2 diffère de gnat à la 17ᵉ décimale.
+- **Révélés au lot 91.** Agrégat d'un sous-type contraint de privé jamais construit (objet à zéro) ; défaut d'un composant de sous-type tableau anonyme rangé comme un scalaire ; `A, B : T RANGE L .. F` partagent leur nœud de sous-type : le contrôle de `A` lit les bornes de `B`.
 - **Révélés au lot 90.** Le nœud d'alignement d'une clause de record existe toujours, à expression vide sans `at mod` ; la dérivation recopie la clause d'un record (nœuds distincts : comparer composant par composant) ; le résultat scalaire d'une conversion non contrôlée était rangé à sa taille, l'appelant le lisant en 64 bits.
 - **Révélés au lot 89.** `ACREC3 (R).D`, sélection sur une conversion : TROU `RECURSE_SELECTED` ; lire `D( SM_VALUE, E )` sur une expression quelconque fait planter l'expanseur — passer par `CODI.VALEUR_OU_VIDE`.
 - **Révélés au lot 88.** Le frontal laisse `SM_EXP_TYPE` vide sur un littéral chaîne : le contexte est donné par chaque site de l'expanseur ; `CONCAT_STRING` garde `1 .. N` quand `L'FIRST < 1` ; un littéral nul hors d'une déclaration d'objet garde `1 .. 0`.
@@ -400,10 +521,10 @@ Les témoins sont dans `tests_TLALOC/` du dépôt : copier `*.ada` dans `$R/temo
 - **Agrégat de record construit en place.** Cible à moitié écrite si une exception survient en cours de route.
 - **Symboles et TROU divers.** c36204a, c34005s, c41105a ; `F'RANGE` évalue deux fois ; `P.ALL := V` sur un sous-type anonyme.
 - **TEXT_IO.** ce3208a ; `FIXED_IO.GET` inexact ; `FLOAT_IO.PUT` au-delà de 15 chiffres.
-- **`SUBTYPE S IS T` sans contrainte.** Renommage de `XD_SOURCE_NAME` du nœud partagé (cc1224a, cc1301a, cc3605a, cc3240a).
-- **Type dérivé d'un formel** (cc1227a, c35003b, c38102e) : re-dériver dans la copie, au frontal.
+- **`SUBTYPE S IS T` sans contrainte.** ~~Renommage de `XD_SOURCE_NAME` du nœud partagé~~ : réglé au lot 93 (cc1301a, cc3605a, cc3240a) ; reste cc1224a (formel tableau dont l'actuel sert à deux formels).
+- **Type dérivé d'un formel** : scalaires complétés dans la copie au lot 94 (`COMPLETER_DERIVE_DE_FORMEL`, cc1227a) ; restent c38102e (vue incomplète pliée à l'analyse) et c37213l (formel privé, actuel record dynamique).
 - **Divers.** `RETURN T'POS (X)` (PROGRAM_ERROR) ; `'WIDTH` d'un sous-type à bornes dynamiques (c35503b).
 - **Agrégats et copies.** Choix valeur d'un sous-agrégat sans contrôles ; `others` évalué aussi pour les choix nommés (tableau de records dynamiques) ; agrégat qualifié vide multidimensionnel (c52103s sur T2) ; `X := P.V` non contrôlé ; taille maximale d'un record mutable à composant 2-D énorme.
 - **Arithmétique universelle (`univ_ops`).** `VECTOR` jamais initialisés au-delà de `L`.
-- **Attributs.** `'BASE'FIRST` d'un flottant ou fixe dérivé (c34003c) ; appartenance à une marque réelle.
+- **Attributs.** Appartenance à une marque réelle (`'BASE'FIRST` d'un flottant dérivé : réglé au lot 92).
 - **`RETURN T (H + 1)`,** `T` tableau de chaînes : TROU `CODE_RETURN`.
