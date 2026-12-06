@@ -2,7 +2,7 @@
 
 Relevé du 2 décembre 2026, sur le dépôt `Team-Ada-83-TLALOC/Ada-83-KALINDA` (commit « drvr X11 » du jour).
 Construction et essais faits avec GNAT 13.3 (`-gnat83`) sous Ubuntu, affichage virtuel Xvfb.
-Mis à jour après les lots 0 à 6b et les décisions de Vincent (§ 0).
+Mis à jour après les lots 0 à 6e et les décisions de Vincent (§ 0).
 
 ## 0. Décisions du 2 décembre 2026
 
@@ -59,6 +59,9 @@ Mis à jour après les lots 0 à 6b et les décisions de Vincent (§ 0).
 - **Depuis le lot 5h** : la Corbeille pleine a son icône ; Remettre en place (⌘Y) ramène un élément posé sur le bureau ou jeté à la Corbeille dans son dossier d'origine ; la fenêtre Presse-papiers montre le texte copié ; un dossier ouvert rangé dans un dossier fermé garde sa position.
 - **Depuis le lot 6a** : `MEMORY` revu ; une allocation ou une retaille impossible lève `STORAGE_ERROR` en laissant le bloc intact, un mauvais usage `CONSTRAINT_ERROR` ; plus de blocs superposés (`IALLOC`) ni de bloc fixe perdu ; tailles des poignées et place libre exactes ; banc de torture `scripts/essai_memory.sh` (4,2 millions d'opérations sans défaut).
 - **Depuis le lot 6b** : le calcul des régions de `DRAW` revu (première partie de la revue de `DRAW`) ; régions justes en coordonnées négatives, forme normale tenue partout, `XOR_RGN`, `INSET_RGN`, `PT_IN_RGN` et `RECT_IN_RGN` corrects, `PT_IN_RECT` selon Inside Macintosh, plus de débordement des tables de travail ni de fuite dans `CLOSE_RGN` ; ports verrouillés ; banc `scripts/essai_regions.sh` (600 000 opérations sans défaut).
+- **Depuis le lot 6c** : le tracé de `DRAW` revu ; `GET_PIXEL` lit l'écran et les plans en mémoire ; ovales et rectangles arrondis tracés ; lignes justes (Bresenham, élargies de la plume) ; cadres découpés correctement ; tout tracé passe par un cœur commun (forme en région, découpe, motif et mode du verbe) ; les cadres d'ovale, de rectangle arrondi et de région entrent dans la région en construction ; banc `scripts/essai_trace.sh` (7 200 opérations et 42 millions de pixels relus sans défaut).
+- **Depuis le lot 6d** : polygones (`OPEN_POLY` à `KILL_POLY`, `OFFSET_POLY`, les cinq verbes), arcs et `PT_TO_ANGLE` (angles rapportés au rectangle, table des sinus en entiers), lignes obliques exactes dans une région (arêtes en escalier au centre des pixels), `MAP_PT`, `MAP_RECT`, `MAP_RGN`, `MAP_POLY`, `SCALE_PT`, `RANDOM` (une graine par programme), `STUFF_HEX` ; le banc `scripts/essai_trace.sh` les essaie tous (7 200 opérations sans défaut).
+- **Depuis le lot 6e** : un port dessine dans un plan en mémoire (`SET_PORT_BITS`) ; `COPY_BITS` et `COPY_MASK` passent par un seul moteur : mise à l'échelle, huit modes, toutes les combinaisons d'écran et de mémoire, découpe exacte (région de masque, visibilité et découpe quelconques), source qui déborde de son plan, recouvrement sans effet ; `SCROLL_RECT` défile son rectangle et rend la région découverte ; les écritures masquées du pilote vidéo avancent dans tous les modes ; le banc `scripts/essai_trace.sh` les essaie tous (23 sortes d'opérations, une graine sur trois en mémoire).
 - **Depuis le lot 4c** : les applications et leurs documents ont leurs icônes, copiées de la liasse de l'application dans le fichier `Desktop` du volume ; Imprimer ; documents lâchés sur une application ; taille mémoire modifiable dans Lire les informations ; la partie ressources suit le rangement et le renommage.
 - **Depuis le lot 4b** : un double-clic sur un document lance l'application de même créateur, qui reçoit le document (`COUNT_APP_FILES`, `GET_APP_FILES`) ; la zone d'un programme vient de sa ressource `'SIZE'`, affichée dans Lire les informations ; le Resource Manager écrit.
 - **Depuis le lot 3f** : menus en français, « Bureau » et la plume à la place de « Finder » et de la pomme, textes accentués.
@@ -151,71 +154,58 @@ Tous les points ci-dessous sont **traités au lot 0**, sauf `impl_appl`, qu'on g
 
 Ils sont dans `KALINDA_ETAT_DES_LIEUX_BILANS.md`, séparés après le lot 6b pour garder ce document à une taille qu'on peut relire et réécrire d'un seul tenant.
 
-## 5 vicies septies. Bilan du lot 6a
+## 5 vicies septies à 5 vicies novies. Bilans des lots 6a à 6c
 
-**Revue de `MEMORY`**, la première de la revue module par module. Elle part d'un **banc de torture** (`scripts/essai_memory.sh`) : une zone, des opérations tirées au hasard (poignées, blocs fixes, tables typées, retailles, verrous, purges, compactions, procédure de gain de place), un modèle témoin du contenu, et après chaque opération le contrôle complet de la zone par `MEMORY.CONTROLE` (chaîne des blocs, maîtres, `IALLOC`, `CBFREE`). Avec le `MEMORY` du lot 5h, les dix premières graines échouent dès la création de la zone, et, ce contrôle retiré, avant la 34e opération ; avec le lot 6a, 660 graines et 4,2 millions d'opérations passent.
+Ils sont dans `KALINDA_ETAT_DES_LIEUX_BILANS_6.md`, séparés après le lot 6e pour la même raison.
 
-**Erreurs.** `ERR := MEMORY_FULL` n'affectait qu'une variable entière (et `MEMORY_FULL` n'avait pas de valeur) : le traitement continuait. `ERREUR` note le code puis lève `STORAGE_ERROR` quand il n'y a plus de place (zone et bloc intacts), `CONSTRAINT_ERROR` pour un mauvais usage. Les codes sont des constantes aux valeurs d'Inside Macintosh (−108 à −117). Les échecs muets de `SET_HANDLE_SIZE` et `SET_PTR_SIZE` (l'appelant écrivait au-delà de son bloc ; un bloc fixe agrandi écrasait la zone), le `null` de `NEW_HANDLE`, les `CZ( 0 )` de `NEW_PTR`, `NEW_ZONE`, `REALLOC_HANDLE` et `MORE_MASTERS` deviennent `STORAGE_ERROR`. `GET_HANDLE_SIZE` d'une poignée vide rend 0 (c'était une violation d'accès), et celle d'une ressource de la ROM sa longueur.
+## 5 tricies. Bilan du lot 6d
 
-**Corruptions.**
-- `IALLOC`, le point de départ des allocations, pouvait tomber dans les données d'un bloc agrandi ou dans la place que `DEGAGE_LES_MOBILES` immobilise : la recherche partait d'une fausse en-tête, et pouvait allouer deux blocs l'un sur l'autre. `RECADRE_IALLOC` est appelé après chaque fusion ou agrandissement.
-- `DEGAGE_LES_MOBILES` en échec laissait un bloc fixe perdu ; le bloc qu'elle déplace est verrouillé pendant qu'on lui cherche une place, et garde ses attributs et sa taille en octets.
-- `ESPACE_VIDE` n'était pas tenu par la retaille : `GET_HANDLE_SIZE`, dont se sert le Resource Manager, rendait l'ancienne taille.
+**Revue de `DRAW`, troisième partie : polygones, arcs, reports.** Presque tout ce que touche ce lot était un bouchon : `OPEN_POLY` rendait `null`, les arcs et les polygones ne traçaient rien, `PT_TO_ANGLE` et `RANDOM` rendaient 0, les `MAP_*` ne faisaient rien. Personne ne s'en servait dans le système : aucun écran des scénarios ne change, et tout est prouvé au banc `scripts/essai_trace.sh`, étendu de 12 à 18 sortes d'opérations.
 
-**Comptes.** `CBFREE` (`FREE_MEM`) était faux de 32 octets dès la création, puis dérivait sur cinq chemins ; il est exact.
+**Les régions de lignes.** Une ligne enregistrée pendant `OPEN_RGN`, ou une arête de polygone, est un escalier : sur chaque ligne de pixels, elle laisse à sa droite les pixels dont le centre est à droite de l'arête ou dessus (règle « haut-gauche »). `SAVE_IN_RGN`, qui calculait en `FIXED` (un entier), est retirée. Le collecteur est passé en paramètre (`AJOUTE_POINTS`) et grandit de moitié ; `REGION_DU_COLLECTEUR` sert à `CLOSE_RGN`, aux polygones et à `MAP_RGN`.
 
-**Purge.** Le trou fait par la purge est pris ; la recherche par tous moyens compacte de nouveau après une purge, puis appelle la procédure de gain de place.
+**Les polygones** sont enregistrés par les lignes pendant `OPEN_POLY`. Le cadre rejoue les lignes (sans refermer, comme sur le Macintosh). Les autres verbes remplissent la région du polygone fermé, par la parité, sur les seules lignes visibles. `FILL_POLY` posait son motif sur une copie du port. Le Pascal d'`UNPROTECTED_FILL_CONVEX_POLYGON` est retiré.
 
-**Interface.** `SET_HANDLE_SIZE` a le profil de la spécification (`H :HDL`) ; `TABLES.SET_HANDLE_SIZE` d'une table purgée n'est plus refusé si elle est verrouillée et garde ses attributs ; `TABLES.REALLOC_HANDLE` ne détruit plus la poignée ; `GZ_SAVE_HND` passe par la table (entrée 29), une application lisait sa copie nulle. `MAX_BLOCK`, `MAX_MEM` et `COMPACT_MEM` rendent la taille allouable.
+**Les arcs** sont l'ovale dans un secteur `[début, début + étendue[`. Les angles sont rapportés au rectangle (45° au coin), par une table des sinus arrondis à 2⁻²⁴ et des produits vectoriels en `LONG_LONG`. Le cadre d'un arc n'entre pas dans une région en construction (Inside Macintosh). `PT_TO_ANGLE` rend l'angle du secteur d'un degré qui contient le point.
 
-`doc/KALINDA_APPLICATIONS.md` a un paragraphe « Mémoire » (section 1). Régression : 40 scénarios, persistances 2 à 7 et catalogue sans défaut ; seules les exceptions voulues de Bonjour.
+**Les reports** : `MAP_PT` (partie entière par défaut), `MAP_RECT`, `MAP_RGN` (chaque point d'inversion reporté, la région refaite), `MAP_POLY`, `SCALE_PT` (au moins (1, 1)). **`RANDOM`** : le générateur de Lehmer ; la graine est une globale de programme (`RAND_SEED`), à 1 au départ. **`STUFF_HEX`** écrit les octets d'une chaîne hexadécimale.
 
-**Reste.**
-- `MOVE_HHI` est vide ; la procédure d'avertissement de purge n'est jamais appelée (à voir avec `RESOURCES` : une ressource purgeable modifiée peut-elle être perdue ?) ; pas de `MEM_ERROR`.
-- `VALIDATION_ZONE` (déverminage) pourrait reprendre les contrôles de `MEMORY.CONTROLE`.
-- Les fonctions `MEMCPY` et `MEMCMP` en commentaire dans `memory.adb` (§ 4) : elles servaient à un GNAT sans runtime ; à garder pour les cibles nues gelées ou à retirer.
-- ~~Prochaine étape : la revue de `DRAW`~~ (lot 6b, en cours).
+**Le banc.** 12 graines de 600 opérations et 46 millions de pixels relus passent ; le banc des régions aussi. Les mutations essayées (escalier, fermeture du polygone, partie entière, `RANDOM`, `STUFF_HEX`, rayon de fin) sont vues dès les premières opérations, sauf deux mutations équivalentes. Celle d'un intervalle d'arc n'était vue qu'une fois sur trois : le banc tire maintenant des carrés, des multiples de 45° et souvent l'inversion, et la voit. Le banc a trouvé un défaut pendant le lot : `MAP_RGN` d'un rectangle vers une destination retournée donnait une région vide. Toutes les lignes des routines nouvelles sont exécutées, sauf deux gardes qu'on n'atteint pas.
 
-## 5 vicies octies. Bilan du lot 6b
-
-**Revue de `DRAW`, première partie : les régions.** L'inventaire de `DRAW` (116 routines, trois corps séparés) et le plan de sa revue en cinq lots (6b à 6f) sont dans `KALINDA_LOT_6B.md`. Ce lot part d'un banc, `scripts/essai_regions.sh`. Il fait tourner six régions et leur modèle en pixels, avec des opérations tirées au hasard :
-- `RECT_RGN`, les quatre opérations ensemblistes (destination égale à une source comprise), `OFFSET_RGN`, `INSET_RGN` ;
-- `OPEN_RGN` avec des cadres ou un chemin de `LINE_TO`, puis `CLOSE_RGN` ;
-- un damier ;
-- les questions.
-
-Après chaque opération, le banc décode chaque région lui-même, la compare au modèle et contrôle sa forme normale. En fin de graine, il vérifie la place libre. Avec le `DRAW` du lot 6a, 30 graines sur 30 échouent avant la 7e opération ; avec le lot 6b, 200 graines et 600 000 opérations passent, et le calcul des régions est couvert à 99,8 %.
-
-**Points.** `DECOMPOSE` débordait pour un `H` négatif, et `TRIER` mélangeait les lignes (bit 15 inversé sur un `H` signé). `POINT_2D` = V × 65536 + H, H signé, se trie directement.
-
-**`CLOSE_RGN`.**
-- `FABRIQUER` lisait au-delà du dernier point collecté ; `ELIMINER_LES_REDONDANTS` sortait de la table. La première est réécrite, la seconde passe par une pile.
-- Sans point, le collecteur n'était pas libéré et `RGN_SAVE` restait.
-- Seul `FRAME_RECT` ajoute son contour à la région (QuickDraw) ; `PAINT_RECT` et les autres verbes ne l'ajoutent plus.
-
-**Forme normale.** Rectangle sans données, vide en `((0,0),(0,0))`, cadre au plus juste. Elle est tenue par `NORMALISER` (nouvelle) dans `FABRIQUER` et `TRANSFEREREGION`. `OFFSET_RGN` ne déplace plus une région vide.
-
-**Opérations.**
-- `COEUR_XOR` recevait résultat et temporaire intervertis, et laissait des lignes vides.
-- Les tables de travail (1024 valeurs) sont à la mesure des sources. Un débordement est repris avec la plus grande table, puis `STORAGE_ERROR`.
-- `INSET_RGN` est réécrit : il écrivait dans la région qu'il lisait.
-
-**Questions.**
-- `PT_IN_RECT` exclut le bord droit et le bord bas (Inside Macintosh).
-- `PT_IN_RGN` lisait la région au lieu du cumul ; elle compte maintenant la parité des points d'inversion.
-- `RECT_IN_RGN` est vrai si un pixel est commun (c'étaient les deux coins).
-- `PT_2_RECT` normalise.
-
-**Blocs qui bougent.** `COPY_RGN`, `FABRIQUER`, `DEVELOPPE_EN_POINTS` et `AJOUTE_SEGMENT` renommaient un bloc au travers d'une allocation. Le port graphique, renommé dans 37 routines de `DRAW`, est verrouillé par `INIT_PORT`, comme un GrafPort du Macintosh.
-
-Ni la spécification ni la table de `DRAW` ne changent : les applications n'ont pas à être reconstruites. Régression : 40 scénarios, persistances 2 à 7 et catalogue sans défaut ; seules les exceptions voulues de Bonjour.
+Ni la spécification ni la table de `DRAW` ne changent : les applications n'ont pas à être reconstruites. Régression : 40 scénarios, persistances 2 à 7 et catalogue sans défaut ; seules les exceptions voulues de Bonjour ; les 347 captures ne diffèrent de celles du lot 6c que par les heures, les dates et le point d'insertion.
 
 **Reste.**
-- `FRAME_RGN` et `STD_RGN` pendant `OPEN_RGN` ; les lignes obliques dans une région, pas encore au banc (lot 6c).
-- `EQUAL_RECT` manque dans l'interface (il changerait la table).
-- `TRANSFERT_RGN_MASQUE_NON_PROTEGE` (lot 6e) et la police (lot 6f) renomment encore un bloc au travers d'une allocation.
-- La tâche `X11_INPUT.LISTEN` ne s'arrête pas sans une première entrée.
-- Prochaine étape : le lot 6c, le tracé (`GET_PIXEL` d'abord, pour pouvoir le tester).
+- Une application ne peut pas encore changer la graine de `RANDOM` (à décider : une entrée d'interface, avec `EQUAL_RECT`).
+- Une région enregistrée a au plus 16 383 points d'inversion : une grande forme oblique enregistrée lève `STORAGE_ERROR`.
+- Points à valider : la règle des pixels des polygones et des arcs, la troncature de `PT_TO_ANGLE`, la plume remise à sa place par `FRAME_POLY` (`KALINDA_LOT_6D_SUITE.md`, à la fin).
+- ~~Prochaine étape : le lot 6e, les transferts de bits et le tracé dans un plan en mémoire~~ (livré).
+
+## 5 tricies semel. Bilan du lot 6e
+
+**Revue de `DRAW`, quatrième partie : transferts de bits, tracé en mémoire, défilement.** Un port pouvait déjà viser un plan en mémoire (`SET_PORT_BITS`), mais tout allait à l'écran, aux coordonnées du plan. `COPY_BITS` ne mettait pas à l'échelle, ne copiait rien d'une mémoire à une mémoire ni au travers d'une découpe quelconque, et copiait de l'écran sans le mode. `COPY_MASK` avait les mêmes manques et une région jamais allouée. `SCROLL_RECT` ignorait son rectangle, ne déplaçait rien avec une découpe quelconque et effaçait dans le mode de la plume.
+
+**Le tracé en mémoire.** `REMPLIR_RECT` et `REMPLIR_RGN`, par où passent toutes les formes, écrivent dans le plan quand il n'est pas l'écran (`APPLIQUE`, la table des huit modes). Le motif est calé sur le coin du plan, comme à l'écran.
+
+**Le moteur des transferts** (`STD_PROCS.TRANSFERER`), d'après Inside Macintosh :
+- le résultat est découpé par le cadre du plan destination et la région de masque, et comme tout tracé si la destination est le plan du port ;
+- le pixel destination prend le pixel source reporté (divisions entières) ; un pixel sans source, ou dont le masque de `COPY_MASK` vaut 0, ne change pas ;
+- la source et le masque sont copiés d'abord, si bien qu'un recouvrement est sans effet ;
+- l'écran est écrit par ligne (`WRITE_LINES`, ou `WRITE_MASKED_LINES`), un plan en mémoire pixel par pixel.
+
+`COPY_BITS`, `COPY_MASK` et `SCROLL_RECT` (`STD_PROCS.DEFILER`) l'appellent ; les écritures sans protection et l'ancien transfert masqué sont retirés.
+
+**Pilote vidéo.** Dans les écritures masquées, les modes `OR`, `BIC` et leurs inverses n'avançaient pas sur un pixel du masque qui ne changeait pas : la suite de la ligne était décalée (le curseur, en `SRC_COPY`, ne le montrait pas).
+
+**Le banc** `essai_trace` passe à 23 sortes d'opérations. Une graine sur trois trace dans un plan en mémoire. Il ajoute `COPY_BITS` (le plan du port vers lui-même, un plan source vers le port, le port vers un plan à part), `COPY_MASK` et `SCROLL_RECT`, contre un modèle en pixels. 12 graines de 600 opérations passent (43 millions de pixels relus), et le banc des régions aussi. Avec le système du lot 6d, les quatre premières graines échouent dès les premières opérations. Seize mutations sont vues ; l'une (la source relue en place) ne l'a été qu'après l'ajout de petits déplacements qui recouvrent la source. Toutes les lignes des routines nouvelles sont exécutées.
+
+Ni la spécification ni la table de `DRAW` ne changent : les applications n'ont pas à être reconstruites. Régression : 40 scénarios, persistances 2 à 7 et catalogue sans défaut ; seules les exceptions voulues de Bonjour. Sur les 347 captures, comparées à celles du lot 6d, les heures, les dates et le point d'insertion mis à part, deux défauts visibles du lot 6d ont disparu. La flèche d'une barre de défilement d'une fenêtre de derrière débordait sur la barre de titre de la fenêtre de devant (`barres`). Les lettres d'une ligne de texte touchée par une alerte écrasaient son cadre (`refus`). Les deux venaient de l'ancien `COPY_BITS` d'une mémoire vers l'écran : il écrivait le rectangle d'avant la découpe par la visibilité.
+
+**Reste.**
+- `ROW_BYTES` n'est pas lu : un plan en mémoire est un `BITS_PLANE` tassé aux bornes de son cadre.
+- Le moteur calcule chaque pixel ; une copie sans mise à l'échelle vers l'écran pourrait aller plus vite.
+- `WRITE_MASKED_PAT_LINES` et `TRANSFER_LINES` n'ont plus d'appelant.
+- Points à valider : la découpe de `COPY_BITS` par le `PORT_RECT`, la règle de mise à l'échelle, `COPY_MASK` qui met à l'échelle (« sans dilatation » dans `kalinda.ads`), le motif calé sur le coin du plan (`KALINDA_LOT_6E_SUITE.md`, à la fin).
+- Prochaine étape : le lot 6f, le texte, le curseur et les ports.
 
 ## 6. Avertissements GNAT à examiner
 
@@ -226,7 +216,7 @@ Ni la spécification ni la table de `DRAW` ne changent : les applications n'ont 
 | `types.adb:49,69,70` et `files-impl-sync.adb:227` | `UNCHECKED_CONVERSION` entre types de tailles différentes | |
 | `files-impl.adb:175–194` | taille de `KTLEAF` non multiple de l'alignement | |
 | ~~`finder_code-edit_cmds.adb` (`TAILLE`)~~ | variable lue sans avoir été affectée | un vrai défaut, corrigé au lot 5h (presse-papiers) ; celle de `finder_code-lists.adb` (`CI`, `TREEINFO`) a disparu au lot 3c |
-| `finder_code.adb:1961` (`NOMS`) | peut être lue avant d'avoir une valeur | faux positif (lot 5h) : seuls les éléments `1 .. NB`, écrits, sont lus |
+| `finder_code.adb:1962` (`NOMS`) | peut être lue avant d'avoir une valeur | faux positif (lot 5h) : seuls les éléments `1 .. NB`, écrits, sont lus |
 
 ## 7. Organisation proposée (lots)
 
@@ -263,7 +253,10 @@ Ni la spécification ni la table de `DRAW` ne changent : les applications n'ont 
 | 5h ✔ | **Corbeille pleine, Remettre en place, presse-papiers** (livré : `KALINDA_LOT_5H.md` et `.patch`) : icône −8 dans la ROM, `SUIT_CORBEILLE`, Put Away (`A_L_ORIGINE`, `DOSSIER_D_ID`), `TAILLE` du presse-papiers, position d'un dossier rangé fermé ; `TE_INSERT` d'une chaîne vide | 5g |
 | 6a ✔ | **Revue de `MEMORY`** (livré : `KALINDA_LOT_6A.md`, `_SUITE.md`, `_BANC.md` et `.patch`) : erreurs signalées (`STORAGE_ERROR`, `CONSTRAINT_ERROR`, codes d'Inside Macintosh), `IALLOC` recadré, `ESPACE_VIDE` et `CBFREE` tenus, `SET_SIZE` et `DEGAGE_LES_MOBILES` fiabilisés, purge, `TABLES`, `GZ_SAVE_HND` ; banc de torture `scripts/essai_memory.sh` | 5h |
 | 6b ✔ | **Revue de `DRAW` (1), les régions** (livré : `KALINDA_LOT_6B.md`, `_SUITE.md` et `.patch`) : points signés, `CLOSE_RGN`, forme normale (`NORMALISER`), `XOR_RGN`, tables de travail à la mesure, `INSET_RGN` réécrit, `PT_IN_RECT`, `PT_IN_RGN`, `RECT_IN_RGN`, `PT_2_RECT`, renommages au travers des allocations, ports verrouillés ; banc `scripts/essai_regions.sh` | 6a |
-| 6c–6f | **Revue de `DRAW`, suite** : le tracé et `GET_PIXEL` (6c) ; polygones et `MAP_*` (6d) ; transferts de bits (6e) ; texte, curseur, ports (6f) | 6b |
+| 6c ✔ | **Revue de `DRAW` (2), le tracé** (livré : `KALINDA_LOT_6C.md`, `_SUITE.md` et `.patch`) : `GET_PIXEL`, cœur commun du tracé (région, découpe, motif et mode du verbe), ovales, rectangles arrondis, lignes de Bresenham, cadres, cadres dans `OPEN_RGN`, `NOT_SRC_BIC` du pilote ; banc `scripts/essai_trace.sh` | 6b |
+| 6d ✔ | **Revue de `DRAW` (3), polygones, arcs, reports** (livré : `KALINDA_LOT_6D.md`, `_SUITE.md` et `.patch`) : arêtes en escalier dans les régions (`AJOUTE_ARETE`, `SAVE_IN_RGN` retirée), polygones, arcs et `PT_TO_ANGLE`, `MAP_*`, `SCALE_PT`, `RANDOM` (graine par programme), `STUFF_HEX`, `FILL_POLY` ; banc `essai_trace` étendu | 6c |
+| 6e ✔ | **Revue de `DRAW` (4), transferts de bits, tracé en mémoire, défilement** (livré : `KALINDA_LOT_6E.md`, `_SUITE.md` et `.patch`) : `REMPLIR_*` en mémoire, moteur `TRANSFERER` (mise à l'échelle, huit modes, écran et mémoire, découpe exacte, recouvrement), `COPY_BITS`, `COPY_MASK`, `SCROLL_RECT` (`DEFILER`), écritures masquées du pilote ; banc `essai_trace` étendu | 6d |
+| 6f | **Revue de `DRAW` (5)** : texte, curseur, ports | 6e |
 | R | **Revue module par module** : ~~`MEMORY`~~ (lot 6a), `DRAW` (lots 6b à 6f), puis `TEXT_EDIT` et `FILES` | 5h |
 | 6 | **Avertissements à risque** (§6) | — |
 | 7 | **Préparation TLALOC** : regrouper les traces `TEXT_IO` derrière un paquetage de trace dépendant de la cible ; vérifier que TLALOC accepte `pragma INTERFACE (ADA, …)` avec `use at` sur sous-programme ; recenser les lectures de paramètres `out` (interdites en Ada 83, non signalées par GNAT : par exemple `RETIRE_OU_DISPO_APPLICATION`) ; clarifier `IO_EXCEPTIONS` (GNAT emploie le sien, et `src/api/io_exceptions.ads` n'est pas compilé) | 1 |
