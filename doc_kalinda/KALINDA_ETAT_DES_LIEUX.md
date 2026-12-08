@@ -2,7 +2,7 @@
 
 Relevé du 2 décembre 2026, sur le dépôt `Team-Ada-83-TLALOC/Ada-83-KALINDA` (commit « drvr X11 » du jour).
 Construction et essais faits avec GNAT 13.3 (`-gnat83`) sous Ubuntu, affichage virtuel Xvfb.
-Mis à jour après les lots 0 à 6e et les décisions de Vincent (§ 0).
+Mis à jour après les lots 0 à 6l et les décisions de Vincent (§ 0).
 
 ## 0. Décisions du 2 décembre 2026
 
@@ -33,13 +33,14 @@ Mis à jour après les lots 0 à 6e et les décisions de Vincent (§ 0).
 - **Standard File (4 décembre 2026)** : d'après les sources Pascal CodeWarrior de 2009 (`StandardFile_Pack3`), le module `kalinda-standard_file-impl.adb` est livré en entier. Dossiers et fichiers sont dans **deux listes**. `SF_REPLY` est modernisé : il ne garde que ce qui sert à KALINDA, sans `V_REF_NUM`. Le Macintosh reste une source d'inspiration, et on améliore en Ada 83 quand c'est possible.
 - **Revue (5 décembre 2026)** : quand le Bureau sera raisonnablement fini, une revue module par module, dans cet ordre : `MEMORY` (le plus critique), `DRAW` (certaines fonctions sont incomplètes), `TEXT_EDIT`, puis `FILES` (avec la casse des noms).
 - **Volume de référence (5 décembre 2026)** : `FA.xz` est un volume vierge fait par KALINDA (lot 5g) et il est suivi dans le dépôt. Les scénarios y posent eux-mêmes ce dont ils ont besoin.
+- **Casse des noms (7 décembre 2026)** : les noms ne distinguent plus la casse, comme sous HFS, **sans changer le format du disque**. L'ordre des clés du catalogue reste celui des codes de caractère, les volumes existants restent lisibles, et l'énumération d'un dossier reste dans cet ordre. Un nom absent sous sa forme exacte est cherché par un parcours du dossier (lot 6h).
 
 ## 1. Ce qui marche
 
 - **Les deux cibles x86_64 compilent sans erreur** : `make_x86_64_linux_X11.sh` et `make_x86_64_linux_fb.sh` (seulement des avertissements).
 - **Au lancement X11** : bureau tramé, barre de menus (« Bureau », plume, Fichier, Edition, Rangement, depuis le lot 3f), Corbeille.
 - **Les menus se déroulent**, et leurs articles sont activés ou grisés.
-- **Disquette** : la commande `I FA` dans le terminal monte le volume, qui apparaît en icône « DISQUE_1 ». La trace affiche `MOUNT amap size 2880`.
+- **Disquette** : la commande `I FA` dans le terminal monte le volume, qui apparaît en icône « DISQUE_1 ». (Les traces de `MOUNT` sont retirées au lot 6h.)
 - **Le mécanisme de relance par TOC** (`DISPATCH.ADRS_TOC`) fonctionne de bout en bout, conformément à `doc/KALINDA_STRUCTURE.md`.
 - **Depuis le lot 2** : ouverture et fermeture des volumes et des dossiers, New Folder, persistance après arrêt et relance.
 - **Depuis le lot 2b** : renommage écrit sur disque (dossiers et volume, doublons refusés), valence tenue à la création, position des fenêtres mémorisée et fenêtres par défaut en escalier, retaille des fenêtres sans plantage.
@@ -62,6 +63,13 @@ Mis à jour après les lots 0 à 6e et les décisions de Vincent (§ 0).
 - **Depuis le lot 6c** : le tracé de `DRAW` revu ; `GET_PIXEL` lit l'écran et les plans en mémoire ; ovales et rectangles arrondis tracés ; lignes justes (Bresenham, élargies de la plume) ; cadres découpés correctement ; tout tracé passe par un cœur commun (forme en région, découpe, motif et mode du verbe) ; les cadres d'ovale, de rectangle arrondi et de région entrent dans la région en construction ; banc `scripts/essai_trace.sh` (7 200 opérations et 42 millions de pixels relus sans défaut).
 - **Depuis le lot 6d** : polygones (`OPEN_POLY` à `KILL_POLY`, `OFFSET_POLY`, les cinq verbes), arcs et `PT_TO_ANGLE` (angles rapportés au rectangle, table des sinus en entiers), lignes obliques exactes dans une région (arêtes en escalier au centre des pixels), `MAP_PT`, `MAP_RECT`, `MAP_RGN`, `MAP_POLY`, `SCALE_PT`, `RANDOM` (une graine par programme), `STUFF_HEX` ; le banc `scripts/essai_trace.sh` les essaie tous (7 200 opérations sans défaut).
 - **Depuis le lot 6e** : un port dessine dans un plan en mémoire (`SET_PORT_BITS`) ; `COPY_BITS` et `COPY_MASK` passent par un seul moteur : mise à l'échelle, huit modes, toutes les combinaisons d'écran et de mémoire, découpe exacte (région de masque, visibilité et découpe quelconques), source qui déborde de son plan, recouvrement sans effet ; `SCROLL_RECT` défile son rectangle et rend la région découverte ; les écritures masquées du pilote vidéo avancent dans tous les modes ; le banc `scripts/essai_trace.sh` les essaie tous (23 sortes d'opérations, une graine sur trois en mémoire).
+- **Depuis le lot 6f** : le texte suit le mode du port, le style (gras, italique, souligné, contour, ombre, condensé, étendu), `SPACE_EXTRA` et la plume cachée ; les mesures du texte sont l'avance de la plume ; une police ou une taille absente est remplacée ; le curseur suit la règle du Macintosh ; `MOVE_PORT_TO` déplace le cadre du plan ; la revue de `DRAW` est terminée (banc `scripts/essai_trace.sh`, 27 sortes d'opérations).
+- **Depuis le lot 6g** : `TEXT_EDIT` réécrit sur les conventions d'Inside Macintosh : lignes coupées au dernier mot qui tient, retour qui termine sa ligne, justification appliquée, sélection changée par différence, `TE_INSERT` sur un éditeur neuf, flèches haute et basse, `TE_SCROLL` qui retrace, `TEXT_BOX` sans fuite ; interligne avec le `LEADING` ; le nom proposé d'un dialogue apparaît choisi ; banc `scripts/essai_texte.sh` (72 000 opérations sans défaut, l'écran comparé au modèle).
+- **Depuis le lot 6h** : `FILES` revu ; les noms ne distinguent plus la casse (format du disque inchangé) ; les blocs de contrôle de fichier sont rendus (plus de limite à 255 ouvertures par montage) ; plusieurs chemins d'accès sur un fichier partagent son état et son cache ; un volume plein refuse une opération avant de rien changer ; un volume au catalogue de plus de trois extensions se remonte ; la marque va de 0 à la fin ; `SET_SIZE` rend les blocs ; `FLUSH_VOL` écrit tout, fichiers ouverts compris ; un volume éjecté lève `VOLOFFLINE` ; banc `scripts/essai_fichiers.sh` et vérificateur de volume `scripts/verifie_volume.py` (164 000 opérations).
+- **Depuis le lot 6i** : `EQUAL_RECT`, et la graine de `RANDOM` qu'une application peut poser et relire (`SET_RAND_SEED`, `GET_RAND_SEED`).
+- **Depuis le lot 6j** : `RESOURCES` revu ; une ressource modifiée ne peut plus être perdue par une purge ; un volume plein ne détruit plus un fichier de ressources, que chaque mise à jour tasse ; une routine qui refuse lève une exception (`RES_NOT_FOUND`…) ; les noms de ressources sont tenus ; un fichier de ressources n'est ouvert qu'une fois par programme.
+- **Depuis le lot 6k** : `SEGMENT_LOADER` revu ; on peut lancer plus de cinq programmes dans une session, et huit à la fois ; à la fin d'un programme ses fichiers sont fermés et ses fichiers de ressources écrits ; `EXIT_TO_SHELL` termine toujours ; `LAUNCH` ne lève plus d'exception ; la taille mémoire d'un programme en cours ne change pas.
+- **Depuis le lot 6l** : `FONTS` revu ; une application peut apporter ses polices dans un fichier de ressources, et les nommer ; une famille absente est remplacée par Geneva de la taille la plus proche ; un caractère absent est tracé comme un rectangle seul, dans son avance (il traînait le ü avec lui) ; `GET_FONT_NAME`, `GET_F_NUM`, `REAL_FONT` et `SET_FONT_LOCK` font ce qu'elles disent ; une police mal formée est ignorée.
 - **Depuis le lot 4c** : les applications et leurs documents ont leurs icônes, copiées de la liasse de l'application dans le fichier `Desktop` du volume ; Imprimer ; documents lâchés sur une application ; taille mémoire modifiable dans Lire les informations ; la partie ressources suit le rangement et le renommage.
 - **Depuis le lot 4b** : un double-clic sur un document lance l'application de même créateur, qui reçoit le document (`COUNT_APP_FILES`, `GET_APP_FILES`) ; la zone d'un programme vient de sa ressource `'SIZE'`, affichée dans Lire les informations ; le Resource Manager écrit.
 - **Depuis le lot 3f** : menus en français, « Bureau » et la plume à la place de « Finder » et de la pomme, textes accentués.
@@ -154,58 +162,77 @@ Tous les points ci-dessous sont **traités au lot 0**, sauf `impl_appl`, qu'on g
 
 Ils sont dans `KALINDA_ETAT_DES_LIEUX_BILANS.md`, séparés après le lot 6b pour garder ce document à une taille qu'on peut relire et réécrire d'un seul tenant.
 
-## 5 vicies septies à 5 vicies novies. Bilans des lots 6a à 6c
+## 5 vicies septies à 5 tricies quinquies. Bilans des lots 6a à 6i
 
-Ils sont dans `KALINDA_ETAT_DES_LIEUX_BILANS_6.md`, séparés après le lot 6e pour la même raison.
+Ils sont dans `KALINDA_ETAT_DES_LIEUX_BILANS_6.md`, séparés après les lots 6e à 6j pour la même raison.
 
-## 5 tricies. Bilan du lot 6d
+## 5 tricies sexies. Bilan du lot 6j
 
-**Revue de `DRAW`, troisième partie : polygones, arcs, reports.** Presque tout ce que touche ce lot était un bouchon : `OPEN_POLY` rendait `null`, les arcs et les polygones ne traçaient rien, `PT_TO_ANGLE` et `RANDOM` rendaient 0, les `MAP_*` ne faisaient rien. Personne ne s'en servait dans le système : aucun écran des scénarios ne change, et tout est prouvé au banc `scripts/essai_trace.sh`, étendu de 12 à 18 sortes d'opérations.
+**Revue de `RESOURCES`**, sur la méthode des lots 6a à 6h. Le module n'avait jamais été revu ; presque chaque routine avait un défaut, et la partie du corps qui les porte (1 130 lignes) est récrite d'un seul tenant (`KALINDA_LOT_6J.md`, `KALINDA_LOT_6J_MODULE_1.md` à `_3.md`, `KALINDA_LOT_6J_BANC.md`). Le lot a été refait le jour même, avant d'être appliqué, sur deux décisions de Vincent (`KALINDA_LOT_6K_PREPARATION.md`) : **des exceptions** plutôt qu'un code `RES_ERROR`, et **les noms de ressources**, tenus comme dans la version Pascal de 2009. Le format du fichier change, sans compatibilité (un bloc des noms suit la carte).
 
-**Les régions de lignes.** Une ligne enregistrée pendant `OPEN_RGN`, ou une arête de polygone, est un escalier : sur chaque ligne de pixels, elle laisse à sa droite les pixels dont le centre est à droite de l'arête ou dessus (règle « haut-gauche »). `SAVE_IN_RGN`, qui calculait en `FIXED` (un entier), est retirée. Le collecteur est passé en paramètre (`AJOUTE_POINTS`) et grandit de moitié ; `REGION_DU_COLLECTEUR` sert à `CLOSE_RGN`, aux polygones et à `MAP_RGN`.
+Les défauts les plus graves :
+- **une ressource purgeable modifiée pouvait être perdue** (la question laissée par le lot 6a) : purgée avant sa mise à jour, elle était écrite avec une taille nulle. `CHANGED_RESOURCE` rend maintenant la poignée non purgeable jusqu'à l'écriture ;
+- **un volume plein détruisait le fichier** : une donnée ajoutée était écrite à la place de la carte, récrite plus loin à la mise à jour seulement. Les données vont maintenant à la fin, la carte du fichier reste valide jusqu'à ce que la nouvelle soit écrite, et `UPDATE_RES_FILE` réserve sa place avant de rien toucher ; il tasse le fichier (`COMPACT_RES_FILE` était vide) ;
+- une poignée ou un fichier qui n'est pas une ressource, la dernière ressource d'un fichier retirée, un fichier ouvert deux fois, un fichier qui n'a pas la forme d'un fichier de ressources, une ressource de taille nulle : des `CONSTRAINT_ERROR`, deux cartes pour un fichier, un chemin d'accès perdu à chaque essai ;
+- une ressource purgée n'était pas rechargée dans sa poignée ; la carte, relogeable, était passée par référence à des routines qui allouent ; les poignées de la « ROM », commune, étaient prises dans la zone du programme demandeur.
 
-**Les polygones** sont enregistrés par les lignes pendant `OPEN_POLY`. Le cadre rejoue les lignes (sans refermer, comme sur le Macintosh). Les autres verbes remplissent la région du polygone fermé, par la parité, sur les seules lignes visibles. `FILL_POLY` posait son motif sur une copie du port. Le Pascal d'`UNPROTECTED_FILL_CONVEX_POLYGON` est retiré.
+**Les exceptions** : `RES_NOT_FOUND`, `RES_F_NOT_FOUND`, `ADD_RES_FAILED`, `RMV_RES_FAILED`, `RES_ATTR_ERR` ; une opération refusée ne change rien. Seules les recherches (`GET_RESOURCE`, `GET_IND_RESOURCE`, `GET_NAMED_RESOURCE`) rendent `null` pour une ressource qui n'existe pas : le système s'en sert. Aucun appelant du système n'a eu à changer. Sur l'hôte GNAT, une application ne rattrape ces exceptions que par `when others` (elle a sa copie de `kalinda.ads`) : accepté pour l'instant.
 
-**Les arcs** sont l'ovale dans un secteur `[début, début + étendue[`. Les angles sont rapportés au rectangle (45° au coin), par une table des sinus arrondis à 2⁻²⁴ et des produits vectoriels en `LONG_LONG`. Le cadre d'un arc n'entre pas dans une région en construction (Inside Macintosh). `PT_TO_ANGLE` rend l'angle du secteur d'un degré qui contient le point.
+**Les noms** : un bloc de chaînes de style Pascal attaché à la carte (`E.NAMES`), écrit à sa suite dans le fichier ; `OFS_IN_NAME` y désigne le nom d'une référence, −1 sans nom. Un nom est rangé sans ses blancs de fin, 255 caractères au plus (`CONSTRAINT_ERROR` au-delà) ; vide, c'est « pas de nom » ; les noms se comparent sans la casse, et `GET_NAMED_RESOURCE` rend la première ressource qui porte le nom. Un nom retiré est ôté du bloc.
 
-**Les reports** : `MAP_PT` (partie entière par défaut), `MAP_RECT`, `MAP_RGN` (chaque point d'inversion reporté, la région refaite), `MAP_POLY`, `SCALE_PT` (au moins (1, 1)). **`RANDOM`** : le générateur de Lehmer ; la graine est une globale de programme (`RAND_SEED`), à 1 au départ. **`STUFF_HEX`** écrit les octets d'une chaîne hexadécimale.
+Une entrée d'interface : `FILES.SAME_FILE`. Les applications sont à reconstruire.
 
-**Le banc.** 12 graines de 600 opérations et 46 millions de pixels relus passent ; le banc des régions aussi. Les mutations essayées (escalier, fermeture du polygone, partie entière, `RANDOM`, `STUFF_HEX`, rayon de fin) sont vues dès les premières opérations, sauf deux mutations équivalentes. Celle d'un intervalle d'arc n'était vue qu'une fois sur trois : le banc tire maintenant des carrés, des multiples de 45° et souvent l'inversion, et la voit. Le banc a trouvé un défaut pendant le lot : `MAP_RGN` d'un rectangle vers une destination retournée donnait une région vide. Toutes les lignes des routines nouvelles sont exécutées, sauf deux gardes qu'on n'atteint pas.
-
-Ni la spécification ni la table de `DRAW` ne changent : les applications n'ont pas à être reconstruites. Régression : 40 scénarios, persistances 2 à 7 et catalogue sans défaut ; seules les exceptions voulues de Bonjour ; les 347 captures ne diffèrent de celles du lot 6c que par les heures, les dates et le point d'insertion.
-
-**Reste.**
-- Une application ne peut pas encore changer la graine de `RANDOM` (à décider : une entrée d'interface, avec `EQUAL_RECT`).
-- Une région enregistrée a au plus 16 383 points d'inversion : une grande forme oblique enregistrée lève `STORAGE_ERROR`.
-- Points à valider : la règle des pixels des polygones et des arcs, la troncature de `PT_TO_ANGLE`, la plume remise à sa place par `FRAME_POLY` (`KALINDA_LOT_6D_SUITE.md`, à la fin).
-- ~~Prochaine étape : le lot 6e, les transferts de bits et le tracé dans un plan en mémoire~~ (livré).
-
-## 5 tricies semel. Bilan du lot 6e
-
-**Revue de `DRAW`, quatrième partie : transferts de bits, tracé en mémoire, défilement.** Un port pouvait déjà viser un plan en mémoire (`SET_PORT_BITS`), mais tout allait à l'écran, aux coordonnées du plan. `COPY_BITS` ne mettait pas à l'échelle, ne copiait rien d'une mémoire à une mémoire ni au travers d'une découpe quelconque, et copiait de l'écran sans le mode. `COPY_MASK` avait les mêmes manques et une région jamais allouée. `SCROLL_RECT` ignorait son rectangle, ne déplaçait rien avec une découpe quelconque et effaçait dans le mode de la plume.
-
-**Le tracé en mémoire.** `REMPLIR_RECT` et `REMPLIR_RGN`, par où passent toutes les formes, écrivent dans le plan quand il n'est pas l'écran (`APPLIQUE`, la table des huit modes). Le motif est calé sur le coin du plan, comme à l'écran.
-
-**Le moteur des transferts** (`STD_PROCS.TRANSFERER`), d'après Inside Macintosh :
-- le résultat est découpé par le cadre du plan destination et la région de masque, et comme tout tracé si la destination est le plan du port ;
-- le pixel destination prend le pixel source reporté (divisions entières) ; un pixel sans source, ou dont le masque de `COPY_MASK` vaut 0, ne change pas ;
-- la source et le masque sont copiés d'abord, si bien qu'un recouvrement est sans effet ;
-- l'écran est écrit par ligne (`WRITE_LINES`, ou `WRITE_MASKED_LINES`), un plan en mémoire pixel par pixel.
-
-`COPY_BITS`, `COPY_MASK` et `SCROLL_RECT` (`STD_PROCS.DEFILER`) l'appellent ; les écritures sans protection et l'ancien transfert masqué sont retirés.
-
-**Pilote vidéo.** Dans les écritures masquées, les modes `OR`, `BIC` et leurs inverses n'avançaient pas sur un pixel du masque qui ne changeait pas : la suite de la ligne était décalée (le curseur, en `SRC_COPY`, ne le montrait pas).
-
-**Le banc** `essai_trace` passe à 23 sortes d'opérations. Une graine sur trois trace dans un plan en mémoire. Il ajoute `COPY_BITS` (le plan du port vers lui-même, un plan source vers le port, le port vers un plan à part), `COPY_MASK` et `SCROLL_RECT`, contre un modèle en pixels. 12 graines de 600 opérations passent (43 millions de pixels relus), et le banc des régions aussi. Avec le système du lot 6d, les quatre premières graines échouent dès les premières opérations. Seize mutations sont vues ; l'une (la source relue en place) ne l'a été qu'après l'ajout de petits déplacements qui recouvrent la source. Toutes les lignes des routines nouvelles sont exécutées.
-
-Ni la spécification ni la table de `DRAW` ne changent : les applications n'ont pas à être reconstruites. Régression : 40 scénarios, persistances 2 à 7 et catalogue sans défaut ; seules les exceptions voulues de Bonjour. Sur les 347 captures, comparées à celles du lot 6d, les heures, les dates et le point d'insertion mis à part, deux défauts visibles du lot 6d ont disparu. La flèche d'une barre de défilement d'une fenêtre de derrière débordait sur la barre de titre de la fenêtre de devant (`barres`). Les lettres d'une ligne de texte touchée par une alerte écrasaient son cadre (`refus`). Les deux venaient de l'ancien `COPY_BITS` d'une mémoire vers l'écran : il écrivait le rectangle d'avant la découpe par la visibilité.
+**Le banc** `scripts/essai_ressources.sh` exerce `RESOURCES` au hasard contre un modèle (18 sortes d'opérations, trois fichiers, des noms de toutes longueurs et de casse variée, une graine sur quatre dans une petite zone, une sur cinq sur un volume presque plein), et **`scripts/verifie_ressources.py`** relit du dehors chaque fichier de ressources et le compare à ce que le banc dit y avoir laissé. Campagne : 140 graines, 180 000 opérations, sans échec ; 418 fichiers et 5 753 ressources relus du dehors, noms compris. Quarante-quatre mutations (treize sur les noms, cinq sur les exceptions) : quarante-trois vues, une équivalente ; quatre demandent plus de graines, et deux ont montré un défaut du tirage du banc, corrigé. Régression complète sans défaut (40 scénarios, persistances 2 à 7, `essai_catalogue.sh`) : aucune exception de `RESOURCES` dans le système ; les 347 captures ne diffèrent de celles du lot 6i que par les heures, les dates, la taille de Bonjour, un kilo-octet de mémoire libre dans « À propos » et un trait d'insertion.
 
 **Reste.**
-- `ROW_BYTES` n'est pas lu : un plan en mémoire est un `BITS_PLANE` tassé aux bornes de son cadre.
-- Le moteur calcule chaque pixel ; une copie sans mise à l'échelle vers l'écran pourrait aller plus vite.
-- `WRITE_MASKED_PAT_LINES` et `TRANSFER_LINES` n'ont plus d'appelant.
-- Points à valider : la découpe de `COPY_BITS` par le `PORT_RECT`, la règle de mise à l'échelle, `COPY_MASK` qui met à l'échelle (« sans dilatation » dans `kalinda.ads`), le motif calé sur le coin du plan (`KALINDA_LOT_6E_SUITE.md`, à la fin).
-- Prochaine étape : le lot 6f, le texte, le curseur et les ports.
+- Une application ne rattrape pas une exception de `RESOURCES` par son nom : à régler avec le chargeur de TLALOC.
+- Le format du fichier de ressources dépend des dispositions de GNAT, comme celui du volume.
+- Deux programmes sur un même fichier de ressources ; les fichiers de ressources qu'une application laisse ouverts à sa fin ; `ROM_MAP_HDL` alloué par chaque application à son lancement.
+- Neuf points à valider (`KALINDA_LOT_6J_BANC.md`, 6j.14) : `SET_RES_ATTRS` qui marque la carte, le tassement à chaque mise à jour, `RELEASE_RESOURCE` d'une ressource de la « ROM », `SET_RES_LOAD`, le nom coupé par `GET_RES_INFO`, l'ordre des refus, `SET_RES_ATTRS` d'une ressource protégée, `WRITE_RESOURCE` en lecture seule, `OFS_IN_NAME` en `LONG`.
+- ~~Prochaine étape : à convenir~~ : la revue de `SEGMENT_LOADER` (lot 6k).
+
+## 5 tricies septies. Bilan du lot 6k
+
+**Revue de `SEGMENT_LOADER`** (`KALINDA_LOT_6K.md`, `KALINDA_LOT_6K_MODULE.md`, `KALINDA_LOT_6K_BANC.md`). Le module ne se joue pas au hasard : son banc, `scripts/essai_chargeur.sh`, **tient la place du Bureau** et lance de vraies applications d'essai, les éprouvettes, dont le comportement est dicté par leurs documents. Dix-sept scènes, une exécution chacune, sur un volume neuf. Le même banc joué sur le lot 6j y trouve 15 scènes en échec sur 17.
+
+Les défauts les plus graves :
+- **cinq lancements par session** : `NOYAU.NEW_PROG` ne mettait pas le bloc programme dans la liste où `DISPOSE_PROG` le cherche ; les blocs n'étaient jamais rendus, et le sixième lancement levait `CONSTRAINT_ERROR` dans le Bureau. Il n'y avait d'ailleurs que cinq blocs pour les huit programmes annoncés (`MAX_PROGS` passe de 7 à 10) ;
+- **un fichier laissé ouvert par un programme le restait jusqu'à l'arrêt**, et ce qu'il avait ajouté à un fichier de ressources autre que sa partie ressources était perdu. À la fin d'un programme, sa tâche retire ses fenêtres, met à jour et ferme ses fichiers de ressources (`RESOURCES.RSRC_ZONE_INIT`, qui était vide), puis ferme ses autres chemins d'accès (`FILES.CLOSE_FILES_OF`, entrée 45 : chaque chemin d'accès connaît la tâche qui l'a ouvert) ;
+- `EXIT_TO_SHELL` était arrêté par un `when others` du programme ; `LAUNCH` laissait sortir une exception en gardant la zone du programme comme zone courante du Bureau, ou en laissant les documents de `SET_APP_FILES` au programme lancé ensuite ; depuis le lot 6j, lire ou changer la taille mémoire fermait la partie ressources que l'appelant avait ouverte.
+
+**Décisions de Vincent** : les fichiers laissés ouverts sont fermés et les fichiers de ressources modifiés écrits ; la taille mémoire d'un programme en cours ne change pas (`SET_APP_MEMORY_SIZE` lève `USE_ERROR`) ; `EXIT_TO_SHELL` pose `FIN_FORCEE`.
+
+`LAUNCH` ne lève plus d'exception. Les applications sont à reconstruire (une entrée dans `FILES`, `MAX_PROGS`).
+
+**Essais** : les 17 scènes passent ; les 28 mutations du lot sont vues par le banc ; les 41 scénarios à l'écran (un de plus, `lancements` : sept lancements de suite, puis la taille mémoire d'un programme en cours), les six persistances et le catalogue passent, sans exception dans les consoles ; les bancs de `FILES` et de `RESOURCES` repassent ; 355 captures comparées à celles du lot 6j : 50 diffèrent, 29 par le cadran de l'Horloge, 11 par des dates, 2 par le trait d'insertion, 8 sont celles de `lancements`, qui échoue sur le lot 6j.
+
+**Reste.**
+- `NOYAU` n'est pas revu : seuls `NEW_PROG`, `FIND_PROG` et `DECLARE_TSK` sont touchés.
+- ~~Le Bureau ne dit rien quand la taille mémoire d'une application qui tourne est refusée~~ : il le dit par une alerte (suite du lot 6k, `KALINDA_LOT_6K_SUITE.md`, décision de Vincent du 8 décembre 2026). Son traite-exceptions autour de `LAUNCH` ne sert plus.
+- Un fichier dont le volume est éjecté à la fin du programme reste ouvert, sans propriétaire.
+- Des huit points à valider (`KALINDA_LOT_6K_BANC.md`, 6k.9), Vincent a répondu aux points 1 (`CLOSE_FILES_OF` reste visible des applications), 3 (`LOAD_FAILED` pour un fichier absent) et 4 (l'alerte) ; restent les points 2 et 5 à 8, et toujours les neuf du lot 6j.
+- ~~Prochaine étape : la revue de `FONTS`~~ (lot 6l), puis `EVENTS`, `WINDOWS`, `CONTROLS`, `MENUS`, `DIALOGS` (l'ordre d'Inside Macintosh, donné par Vincent ; `TEXT_EDIT` est fait).
+
+## 5 tricies octies. Bilan du lot 6l
+
+**Revue de `FONTS`** (`KALINDA_LOT_6L.md`, `KALINDA_LOT_6L_MODULE.md`, `KALINDA_LOT_6L_BANC.md`). Le module est récrit (le calcul du style du lot 6f est gardé). Banc `scripts/essai_polices.sh` en sept scènes, la dernière au hasard contre un modèle, avec deux fichiers de polices faits par le banc ; vérificateur des polices de la « ROM » lues dans le source, `scripts/verifie_polices.py` ; une scène de plus au banc du chargeur (la police du fichier d'un programme, vue des autres). Joué sur le lot 6k, le banc échoue dans six scènes sur sept, et le vérificateur trouve sept défauts.
+
+Les défauts les plus graves :
+- **le cache des polices était commun à tous les programmes et jamais invalidé** : la police choisie par un programme dans son fichier servait aux autres, et restait dans le cache après la fermeture du fichier, poignée détruite ; le Bureau levait une exception au tracé suivant. Le choix est maintenant gardé par programme, et tant que les ressources n'ont pas changé (`GLOBALES.VERSION_RESSOURCES`, augmenté par `RESOURCES`) ;
+- une police purgée était rendue vide, et une police d'un fichier prise sans contrôle : `DRAW` lisait hors du bloc. La police rendue est chargée et bien formée ;
+- **le symbole manquant était collé au ü** dans les trois polices de la « ROM » : un caractère absent était tracé « ü□ », hors de son avance. Le symbole est passé en 253 (seules les données changent) ; Monaco est déclarée à largeur fixe ;
+- `GET_FONT_NAME` levait `CONSTRAINT_ERROR` dans presque tout tampon ; `REAL_FONT` répondait toujours oui ; `SET_FONT_LOCK` ne faisait rien.
+
+**Décisions de Vincent** : le symbole manquant dans sa propre case ; les vrais noms, sans la casse, et ceux des familles apportées par un fichier ; Times et Courier gardent 5 et 6 ; −1 pour un nom inconnu ; une famille absente donne Geneva de la taille la plus proche, puis Chicago 12 ; les polices des fichiers prises en charge proprement.
+
+Les applications n'ont pas à être reconstruites (seuls des commentaires de `kalinda.ads` changent).
+
+**Essais** : le banc des polices passe ; 28 des 30 mutations du lot sont vues (l'une par la scène 18 du chargeur), les deux autres sont sans effet observable (6l.6) ; les 18 scènes du chargeur, les bancs de `RESOURCES`, de `TEXT_EDIT` et du tracé passent (le modèle du banc du tracé suit la nouvelle règle de substitution) ; les 41 scénarios à l'écran, les six persistances et le catalogue passent, sans exception dans les consoles ; 356 captures comparées à celles du lot 6k suite : 43 diffèrent, 29 par le cadran de l'Horloge, 13 par les fenêtres d'informations (dates, et la taille du fichier d'une application, qui porte le chemin de sa bibliothèque), 1 par le trait d'insertion ; aucune par le texte.
+
+**Reste.**
+- Sept points à valider (`KALINDA_LOT_6L_BANC.md`, 6l.8), dont le format des polices venues d'un Macintosh (le symbole manquant y est après `lastChar`) et l'ajout de polices à la « ROM » (New York, Times et Courier n'ont rien à tracer).
+- Les points 2 et 5 à 8 du lot 6k, les neuf du lot 6j.
+- Prochaine étape : la revue de `EVENTS`, puis `WINDOWS`, `CONTROLS`, `MENUS`, `DIALOGS`.
 
 ## 6. Avertissements GNAT à examiner
 
@@ -213,7 +240,7 @@ Ni la spécification ni la table de `DRAW` ne changent : les applications n'ont 
 |-------------|---------------|--------------|
 | `memory-impl.adb:84` | la superposition `RAM use at RAM_BASE` est initialisée par défaut, car les champs accès valent `null` | sans danger sous Linux, où la RAM vient d'un `new` ; à surveiller sur machine nue. ~~`memory-impl.adb:776` : code inaccessible~~ (lot 6a) |
 | `kalinda-dialogs-impl.adb:1067` | `STD_FILTER_PROC` peut être lu avant son initialisation | ordre d'élaboration |
-| `types.adb:49,69,70` et `files-impl-sync.adb:227` | `UNCHECKED_CONVERSION` entre types de tailles différentes | |
+| `types.adb:49,69,70` et `files-impl-sync.adb:236` | `UNCHECKED_CONVERSION` entre types de tailles différentes | |
 | `files-impl.adb:175–194` | taille de `KTLEAF` non multiple de l'alignement | |
 | ~~`finder_code-edit_cmds.adb` (`TAILLE`)~~ | variable lue sans avoir été affectée | un vrai défaut, corrigé au lot 5h (presse-papiers) ; celle de `finder_code-lists.adb` (`CI`, `TREEINFO`) a disparu au lot 3c |
 | `finder_code.adb:1962` (`NOMS`) | peut être lue avant d'avoir une valeur | faux positif (lot 5h) : seuls les éléments `1 .. NB`, écrits, sont lus |
@@ -256,8 +283,14 @@ Ni la spécification ni la table de `DRAW` ne changent : les applications n'ont 
 | 6c ✔ | **Revue de `DRAW` (2), le tracé** (livré : `KALINDA_LOT_6C.md`, `_SUITE.md` et `.patch`) : `GET_PIXEL`, cœur commun du tracé (région, découpe, motif et mode du verbe), ovales, rectangles arrondis, lignes de Bresenham, cadres, cadres dans `OPEN_RGN`, `NOT_SRC_BIC` du pilote ; banc `scripts/essai_trace.sh` | 6b |
 | 6d ✔ | **Revue de `DRAW` (3), polygones, arcs, reports** (livré : `KALINDA_LOT_6D.md`, `_SUITE.md` et `.patch`) : arêtes en escalier dans les régions (`AJOUTE_ARETE`, `SAVE_IN_RGN` retirée), polygones, arcs et `PT_TO_ANGLE`, `MAP_*`, `SCALE_PT`, `RANDOM` (graine par programme), `STUFF_HEX`, `FILL_POLY` ; banc `essai_trace` étendu | 6c |
 | 6e ✔ | **Revue de `DRAW` (4), transferts de bits, tracé en mémoire, défilement** (livré : `KALINDA_LOT_6E.md`, `_SUITE.md` et `.patch`) : `REMPLIR_*` en mémoire, moteur `TRANSFERER` (mise à l'échelle, huit modes, écran et mémoire, découpe exacte, recouvrement), `COPY_BITS`, `COPY_MASK`, `SCROLL_RECT` (`DEFILER`), écritures masquées du pilote ; banc `essai_trace` étendu | 6d |
-| 6f | **Revue de `DRAW` (5)** : texte, curseur, ports | 6e |
-| R | **Revue module par module** : ~~`MEMORY`~~ (lot 6a), `DRAW` (lots 6b à 6f), puis `TEXT_EDIT` et `FILES` | 5h |
+| 6f ✔ | **Revue de `DRAW` (5), texte, polices, curseur, ports** (livré : `KALINDA_LOT_6F.md`, `_SUITE.md` et `.patch`) : `STD_TEXT` (mode, style, `SPACE_EXTRA`, plume cachée), mesures, `FM_SWAP_FONT` (remplacement, style, cache), règle du curseur, `MOVE_PORT_TO`, `INIT_PORT` ; banc `essai_trace` étendu | 6e |
+| 6g ✔ | **Revue de `TEXT_EDIT`** (livré : `KALINDA_LOT_6G.md`, `_SUITE.md`, `_MODULE_1.md`, `_MODULE_2.md` et `.patch`) : corps réécrit (lignes, affichage, sélection par différence, `REMPLACER`, clic, `TE_SCROLL`, `TEXT_BOX`, TEScrap), interligne, `DRAW_DIALOG` ; banc `scripts/essai_texte.sh` | 6f |
+| 6h ✔ | **Revue de `FILES`** (livré : `KALINDA_LOT_6H.md`, `_SUITE.md` à `_SUITE_4.md`, `_BANC.md` et `.patch`) : casse des noms (format inchangé), blocs de contrôle rendus, chemins d'accès qui partagent leur état, cache par bloc du disque, volume plein, ordre du montage, marque en `NATURAL`, `SET_SIZE` qui rend les blocs, `FLUSH_VOL` complet, volume éjecté, `SET_F_INFO`, `SET_CAT_INFO` ; banc `scripts/essai_fichiers.sh`, vérificateur `scripts/verifie_volume.py` | 6g |
+| 6i ✔ | **Entrées de `DRAW` en attente** (livré : `KALINDA_LOT_6I.md` et `.patch`) : `EQUAL_RECT`, `SET_RAND_SEED`, `GET_RAND_SEED` ; banc `essai_trace` étendu | 6h |
+| 6j ✔ | **Revue de `RESOURCES`** (livré : `KALINDA_LOT_6J.md`, `_MODULE_1` à `_3`, `_BANC` et `.patch`) : routines récrites, exceptions, noms de ressources, `FILES.SAME_FILE`, mise à jour sûre et tassement ; banc `essai_ressources`, `verifie_ressources.py` | 6i |
+| 6k ✔ | **Revue de `SEGMENT_LOADER`** (livré : `KALINDA_LOT_6K.md`, `_MODULE`, `_BANC` et `.patch`) : la fin d'un programme (`FILES.CLOSE_FILES_OF`, `RESOURCES.RSRC_ZONE_INIT`), `LAUNCH` sans exception, `EXIT_TO_SHELL`, la taille mémoire, les blocs programme de `NOYAU` ; banc `essai_chargeur` et ses éprouvettes ; scénario `lancements` | 6j |
+| 6l ✔ | **Revue de `FONTS`** (livré : `KALINDA_LOT_6L.md`, `_MODULE`, `_BANC` et `.patch`) : module récrit (cache par programme invalidé par `GLOBALES.VERSION_RESSOURCES`, police chargée et contrôlée, Geneva pour une famille absente, noms, `REAL_FONT`, `SET_FONT_LOCK`) ; symbole manquant des polices de la « ROM » en 253 ; banc `essai_polices`, `verifie_polices.py`, scène 18 du chargeur | 6k |
+| R ✔ | **Revue module par module** : ~~`MEMORY`~~ (lot 6a), ~~`DRAW`~~ (lots 6b à 6f), ~~`TEXT_EDIT`~~ (lot 6g), ~~`FILES`~~ (lot 6h) : terminée | 5h |
 | 6 | **Avertissements à risque** (§6) | — |
 | 7 | **Préparation TLALOC** : regrouper les traces `TEXT_IO` derrière un paquetage de trace dépendant de la cible ; vérifier que TLALOC accepte `pragma INTERFACE (ADA, …)` avec `use at` sur sous-programme ; recenser les lectures de paramètres `out` (interdites en Ada 83, non signalées par GNAT : par exemple `RETIRE_OU_DISPO_APPLICATION`) ; clarifier `IO_EXCEPTIONS` (GNAT emploie le sien, et `src/api/io_exceptions.ads` n'est pas compilé) | 1 |
 
