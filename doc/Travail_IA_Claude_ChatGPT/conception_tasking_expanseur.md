@@ -39,25 +39,21 @@ spécification. Proposition :
 
 Ce point touche la phase bibliothèque, donc l'autre front : à caler avec lui.
 
-### 2.3 Une interface du noyau faite pour l'expanseur
+### 2.3 Une interface du noyau faite pour l'expanseur (révisé au lot E1)
 
-Émettre un appel est simple quand tous les paramètres sont des scalaires en mode `in` et que le résultat est
-celui d'une fonction ; les paramètres `out`, les records et les tableaux non contraints demandent des
-temporaires et des descripteurs. La partie visible de `TASKING` est donc retouchée dans ce sens, sans changer
-le noyau :
+La convention d'appel rend la plupart des paramètres simples à émettre : un scalaire `in` s'empile par valeur,
+un scalaire `out` par l'adresse de la cellule à remplir, un record par l'adresse de sa cellule `_disp`. Seuls
+les tableaux non contraints coûtent (doublet et descripteur). La partie visible de `TASKING` garde donc ses
+profils, sauf les deux services qui prenaient un tableau :
 
-| Aujourd'hui | Pour l'expanseur |
+| Avant | Depuis E1 |
 |---|---|
-| `CREER_TACHE (T out, PATRON, LISTE in out)` | `function CREER_TACHE (PATRON, LISTE : ADDRESS) return TACHE` |
-| `ACTIVER (LISTE in out)` | `ACTIVER (LISTE : ADDRESS)` |
-| `ACCEPTER (ENTREE, PARAMETRES out)` | `function ACCEPTER (ENTREE) return ADDRESS` |
-| `APPELER_AVANT (..., ACCEPTEE out)` | `function APPELER_AVANT (...) return BOOLEAN` |
-| `ATTENDRE_UN_APPEL[_OU_TERMINER] (CHOIX tableau, ..., CHOISIE out, PARAMETRES out)` | `function SELECTIONNER (CHOIX : ADDRESS; NOMBRE; DELAI; TERMINAISON) return NATURAL`, puis `function PARAMETRES_ACCEPTES return ADDRESS` |
-| `AVORTER (LISTE tableau)` | `AVORTER (LISTE : ADDRESS; NOMBRE)` |
+| `ATTENDRE_UN_APPEL (CHOIX, DELAI, CHOISIE, PARAMETRES)` et `ATTENDRE_UN_APPEL_OU_TERMINER (...)` | `OUVRIR (RANG, ENTREE)` par alternative `accept` ouverte, puis `SELECTIONNER (DELAI, TERMINAISON, CHOISIE, PARAMETRES)` |
+| `AVORTER (LISTE)` | `DESIGNER (T)` par tâche nommée, puis `AVORTER` |
 
-`APPELER`, `FIN_DE_RENDEZ_VOUS`, `FIN_DE_RENDEZ_VOUS_EN_EXCEPTION`, `ENTRER_MAITRE`, `QUITTER_MAITRE`,
-`FIN_D_ACTIVATION`, `EXCEPTION_NON_TRAITEE`, `ACHEVER`, `ATTENDRE`, `APPELABLE`, `TERMINEE` ne changent pas.
-Les témoins écrits à la main sont adaptés ; ils restent la recette du noyau.
+Les types `ALTERNATIVE`, `ALTERNATIVES` et `LISTE_DE_TACHES` disparaissent. S'ajoute `FIN_DU_PROGRAMME`.
+La première version de cette note proposait de transformer les paramètres `out` en résultats de fonction : ce
+n'est pas nécessaire.
 
 ## 3. Représentation
 
@@ -116,7 +112,8 @@ Les entrées sont numérotées dans l'ordre de la spécification. Entrée simple
   `when others => QUITTER_MAITRE ; raise ;`.
 - Un paquetage n'est pas un maître. Les tâches d'un paquetage de bibliothèque dépendent du programme : BIND
   émet, après le retour du programme principal, `CALL TASKING.FIN_DU_PROGRAMME` (attente des dépendantes de
-  niveau 0) quand `TASKING` est dans la fermeture.
+  niveau 0) quand `TASKING` est dans la fermeture. BIND travaille sur le catalogue, sans arbre : l'étiquette est
+  `FIN_DU_PROGRAMME_L1`, ce sous-programme étant le premier déclaré dans `tasking.ads` (comme `<MAIN>_L1`).
 
 ### 4.2 Appel d'entrée
 
@@ -152,10 +149,10 @@ Point à vérifier en codant : les formels tableaux non contraints (descripteur 
 
 ### 4.4 Select
 
-- **Attente sélective** : une table `(entrée, ouverte)` par alternative `accept`, remplie en évaluant les
-  gardes ; `DELAI` = le plus court des `delay` ouverts, `0.0` pour `else`, `SANS_FIN` sinon ; `TERMINAISON` =
+- **Attente sélective** : `OUVRIR (rang, entrée)` pour chaque alternative `accept` dont la garde est vraie ;
+  `DELAI` = le plus court des `delay` ouverts, `0.0` pour `else`, `SANS_FIN` sinon ; `TERMINAISON` =
   garde du `terminate`. `SELECTIONNER` rend le rang choisi (0 = délai ou else) ; suit un aiguillage vers
-  l'alternative, dont l'accept commence après son `ACCEPTER` (l'adresse est lue par `PARAMETRES_ACCEPTES`).
+  l'alternative, dont l'accept commence après son `ACCEPTER` (l'adresse est rendue par `SELECTIONNER`).
   Plusieurs `delay` : le rang du plus court est gardé pour l'aiguillage.
 - **Appel conditionnel** : `APPELER_AVANT (..., 0.0)` ; **temporisé** : `APPELER_AVANT (..., D)`. Résultat
   faux : branche `else` / `or delay`.
@@ -165,7 +162,7 @@ Point à vérifier en codant : les formels tableaux non contraints (descripteur 
 | Construction | Émission |
 |---|---|
 | `delay D;` | `ATTENDRE (D)` |
-| `abort T1, T2;` | table temporaire des tâches, `AVORTER (table, 2)` |
+| `abort T1, T2;` | `DESIGNER (T1)`, `DESIGNER (T2)`, `AVORTER` |
 | `T'CALLABLE`, `T'TERMINATED` | `APPELABLE (T)`, `TERMINEE (T)` |
 | `E'COUNT` | `NOMBRE_D_APPELANTS (numéro)` |
 | `T'STORAGE_SIZE` | lu dans le patron |
